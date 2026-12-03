@@ -1,0 +1,3087 @@
+{
+  "europlatano": {
+    "chronology": {
+      "date_unit": "D",
+      "splits": {
+        "2022": {
+          "train": {
+            "observations": 20000,
+            "origin": [
+              "2014-12-29",
+              "2020-11-05"
+            ],
+            "target": [
+              "2015-01-26",
+              "2020-12-03"
+            ]
+          },
+          "validation": {
+            "observations": 16306,
+            "origin": [
+              "2020-12-07",
+              "2021-11-05"
+            ],
+            "target": [
+              "2021-01-04",
+              "2021-12-03"
+            ]
+          },
+          "test": {
+            "observations": 12327,
+            "origin": [
+              "2021-12-06",
+              "2022-12-02"
+            ],
+            "target": [
+              "2022-01-03",
+              "2022-12-30"
+            ]
+          }
+        },
+        "2023": {
+          "train": {
+            "observations": 20000,
+            "origin": [
+              "2014-12-29",
+              "2021-11-05"
+            ],
+            "target": [
+              "2015-01-26",
+              "2021-12-03"
+            ]
+          },
+          "validation": {
+            "observations": 11368,
+            "origin": [
+              "2021-12-06",
+              "2022-11-04"
+            ],
+            "target": [
+              "2022-01-03",
+              "2022-12-02"
+            ]
+          },
+          "test": {
+            "observations": 16909,
+            "origin": [
+              "2022-12-05",
+              "2023-12-01"
+            ],
+            "target": [
+              "2023-01-02",
+              "2023-12-29"
+            ]
+          }
+        },
+        "2024": {
+          "train": {
+            "observations": 20000,
+            "origin": [
+              "2014-12-29",
+              "2022-11-04"
+            ],
+            "target": [
+              "2015-01-26",
+              "2022-12-02"
+            ]
+          },
+          "validation": {
+            "observations": 15705,
+            "origin": [
+              "2022-12-05",
+              "2023-11-03"
+            ],
+            "target": [
+              "2023-01-02",
+              "2023-12-01"
+            ]
+          },
+          "test": {
+            "observations": 17989,
+            "origin": [
+              "2023-12-04",
+              "2024-12-03"
+            ],
+            "target": [
+              "2024-01-01",
+              "2024-12-31"
+            ]
+          }
+        },
+        "2025": {
+          "train": {
+            "observations": 20000,
+            "origin": [
+              "2014-12-29",
+              "2023-11-03"
+            ],
+            "target": [
+              "2015-01-26",
+              "2023-12-01"
+            ]
+          },
+          "validation": {
+            "observations": 16425,
+            "origin": [
+              "2023-12-04",
+              "2024-11-05"
+            ],
+            "target": [
+              "2024-01-01",
+              "2024-12-03"
+            ]
+          },
+          "test": {
+            "observations": 17535,
+            "origin": [
+              "2024-12-05",
+              "2025-12-03"
+            ],
+            "target": [
+              "2025-01-02",
+              "2025-12-31"
+            ]
+          }
+        },
+        "2026": {
+          "train": {
+            "observations": 20000,
+            "origin": [
+              "2014-12-29",
+              "2024-11-05"
+            ],
+            "target": [
+              "2015-01-26",
+              "2024-12-03"
+            ]
+          },
+          "validation": {
+            "observations": 16370,
+            "origin": [
+              "2024-12-05",
+              "2025-11-05"
+            ],
+            "target": [
+              "2025-01-02",
+              "2025-12-03"
+            ]
+          },
+          "test": {
+            "observations": 2012,
+            "origin": [
+              "2025-12-04",
+              "2026-01-29"
+            ],
+            "target": [
+              "2026-01-01",
+              "2026-02-26"
+            ]
+          }
+        }
+      },
+      "test_to_later_validation": [
+        {
+          "test_window": "2022",
+          "validation_window": "2023",
+          "shared_identifiers": 11368
+        },
+        {
+          "test_window": "2022",
+          "validation_window": "2024",
+          "shared_identifiers": 0
+        },
+        {
+          "test_window": "2022",
+          "validation_window": "2025",
+          "shared_identifiers": 0
+        },
+        {
+          "test_window": "2022",
+          "validation_window": "2026",
+          "shared_identifiers": 0
+        },
+        {
+          "test_window": "2023",
+          "validation_window": "2024",
+          "shared_identifiers": 15705
+        },
+        {
+          "test_window": "2023",
+          "validation_window": "2025",
+          "shared_identifiers": 0
+        },
+        {
+          "test_window": "2023",
+          "validation_window": "2026",
+          "shared_identifiers": 0
+        },
+        {
+          "test_window": "2024",
+          "validation_window": "2025",
+          "shared_identifiers": 16425
+        },
+        {
+          "test_window": "2024",
+          "validation_window": "2026",
+          "shared_identifiers": 0
+        },
+        {
+          "test_window": "2025",
+          "validation_window": "2026",
+          "shared_identifiers": 16370
+        }
+      ]
+    },
+    "models": {
+      "tabnet": {
+        "variants": {
+          "S": "perdida_mae",
+          "M": "perdida_mae"
+        },
+        "evaluation": {
+          "original": {
+            "eligible_observations": 64760,
+            "scored_observations": 64760,
+            "tolerance_by_window": {
+              "2022": 7.0200000000000005,
+              "2023": 7.15,
+              "2024": 8.5,
+              "2025": 9.18
+            },
+            "validation_iqr": {
+              "pooled": {
+                "checks": 1406715,
+                "failures": {
+                  "S": 616856,
+                  "M": 575189
+                },
+                "rates_percent": {
+                  "S": 43.85081555254618,
+                  "M": 40.88880832293677
+                },
+                "reduction_pp": 2.962007229609409
+              },
+              "by_rule": {
+                "Area@1.3": {
+                  "checks": 323800,
+                  "failures": {
+                    "S": 300214,
+                    "M": 279637
+                  },
+                  "rates_percent": {
+                    "S": 92.71587399629401,
+                    "M": 86.36102532427424
+                  },
+                  "reduction_pp": 6.354848672019766
+                },
+                "Territory.Precipitation@1.2": {
+                  "checks": 56230,
+                  "failures": {
+                    "S": 4274,
+                    "M": 3586
+                  },
+                  "rates_percent": {
+                    "S": 7.600924773252712,
+                    "M": 6.377378623510581
+                  },
+                  "reduction_pp": 1.2235461497421305
+                },
+                "Territory.Humidity@0.04": {
+                  "checks": 323305,
+                  "failures": {
+                    "S": 5,
+                    "M": 7
+                  },
+                  "rates_percent": {
+                    "S": 0.0015465272730084596,
+                    "M": 0.0021651381822118433
+                  },
+                  "reduction_pp": -0.0006186109092033838
+                },
+                "Area@1.4": {
+                  "checks": 323800,
+                  "failures": {
+                    "S": 306823,
+                    "M": 287223
+                  },
+                  "rates_percent": {
+                    "S": 94.75694873378629,
+                    "M": 88.70382952439778
+                  },
+                  "reduction_pp": 6.053119209388512
+                },
+                "Territory.Precipitation@1.3": {
+                  "checks": 56230,
+                  "failures": {
+                    "S": 5518,
+                    "M": 4687
+                  },
+                  "rates_percent": {
+                    "S": 9.813266939356216,
+                    "M": 8.335408145118265
+                  },
+                  "reduction_pp": 1.4778587942379513
+                },
+                "Territory.Humidity@0.06": {
+                  "checks": 323350,
+                  "failures": {
+                    "S": 22,
+                    "M": 49
+                  },
+                  "rates_percent": {
+                    "S": 0.006803773001391681,
+                    "M": 0.015153858048554198
+                  },
+                  "reduction_pp": -0.008350085047162517
+                }
+              },
+              "by_window": {
+                "2022": {
+                  "checks": 273180,
+                  "failures": {
+                    "S": 119419,
+                    "M": 113229
+                  },
+                  "rates_percent": {
+                    "S": 43.714400761402736,
+                    "M": 41.44849549747419
+                  },
+                  "reduction_pp": 2.2659052639285453
+                },
+                "2023": {
+                  "checks": 364020,
+                  "failures": {
+                    "S": 161593,
+                    "M": 143805
+                  },
+                  "rates_percent": {
+                    "S": 44.391242239437396,
+                    "M": 39.50469754409099
+                  },
+                  "reduction_pp": 4.88654469534641
+                },
+                "2024": {
+                  "checks": 383435,
+                  "failures": {
+                    "S": 172173,
+                    "M": 161888
+                  },
+                  "rates_percent": {
+                    "S": 44.90278665223571,
+                    "M": 42.220454575090955
+                  },
+                  "reduction_pp": 2.6823320771447574
+                },
+                "2025": {
+                  "checks": 386080,
+                  "failures": {
+                    "S": 163671,
+                    "M": 156267
+                  },
+                  "rates_percent": {
+                    "S": 42.393027351844175,
+                    "M": 40.475290095317035
+                  },
+                  "reduction_pp": 1.9177372565271447
+                }
+              },
+              "intervals": {
+                "56": {
+                  "pooled": {
+                    "ci95": [
+                      1.8226892578823073,
+                      4.084858516439263
+                    ],
+                    "valid_replicates": 20000
+                  },
+                  "by_window": {
+                    "2022": {
+                      "ci95": [
+                        0.7909488536843652,
+                        3.3100978573333713
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2023": {
+                      "ci95": [
+                        3.2122914959134126,
+                        6.568280355785785
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024": {
+                      "ci95": [
+                        0.8568192976856682,
+                        4.54804842796417
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2025": {
+                      "ci95": [
+                        0.28201309048879225,
+                        3.6964819182442907
+                      ],
+                      "valid_replicates": 20000
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "revisada": {
+            "eligible_observations": 64760,
+            "scored_observations": 64760,
+            "tolerance_by_window": {
+              "2022": 7.0200000000000005,
+              "2023": 7.15,
+              "2024": 8.5,
+              "2025": 9.18
+            },
+            "validation_iqr": {
+              "pooled": {
+                "checks": 1406715,
+                "failures": {
+                  "S": 443498,
+                  "M": 444452
+                },
+                "rates_percent": {
+                  "S": 31.527210557931067,
+                  "M": 31.595028132919605
+                },
+                "reduction_pp": -0.06781757498853712
+              },
+              "by_rule": {
+                "Area@1.3": {
+                  "checks": 323800,
+                  "failures": {
+                    "S": 206290,
+                    "M": 206201
+                  },
+                  "rates_percent": {
+                    "S": 63.709079678814085,
+                    "M": 63.68159357628166
+                  },
+                  "reduction_pp": 0.027486102532427423
+                },
+                "Territory.Precipitation@1.2": {
+                  "checks": 56230,
+                  "failures": {
+                    "S": 4274,
+                    "M": 3586
+                  },
+                  "rates_percent": {
+                    "S": 7.600924773252712,
+                    "M": 6.377378623510581
+                  },
+                  "reduction_pp": 1.2235461497421305
+                },
+                "Territory.Humidity@0.04": {
+                  "checks": 323305,
+                  "failures": {
+                    "S": 5,
+                    "M": 7
+                  },
+                  "rates_percent": {
+                    "S": 0.0015465272730084596,
+                    "M": 0.0021651381822118433
+                  },
+                  "reduction_pp": -0.0006186109092033838
+                },
+                "Area@1.4": {
+                  "checks": 323800,
+                  "failures": {
+                    "S": 227389,
+                    "M": 229922
+                  },
+                  "rates_percent": {
+                    "S": 70.22513897467573,
+                    "M": 71.00741198270538
+                  },
+                  "reduction_pp": -0.7822730080296479
+                },
+                "Territory.Precipitation@1.3": {
+                  "checks": 56230,
+                  "failures": {
+                    "S": 5518,
+                    "M": 4687
+                  },
+                  "rates_percent": {
+                    "S": 9.813266939356216,
+                    "M": 8.335408145118265
+                  },
+                  "reduction_pp": 1.4778587942379513
+                },
+                "Territory.Humidity@0.06": {
+                  "checks": 323350,
+                  "failures": {
+                    "S": 22,
+                    "M": 49
+                  },
+                  "rates_percent": {
+                    "S": 0.006803773001391681,
+                    "M": 0.015153858048554198
+                  },
+                  "reduction_pp": -0.008350085047162517
+                }
+              },
+              "by_window": {
+                "2022": {
+                  "checks": 273180,
+                  "failures": {
+                    "S": 89534,
+                    "M": 88425
+                  },
+                  "rates_percent": {
+                    "S": 32.77472728603851,
+                    "M": 32.368767845376674
+                  },
+                  "reduction_pp": 0.4059594406618347
+                },
+                "2023": {
+                  "checks": 364020,
+                  "failures": {
+                    "S": 117805,
+                    "M": 124404
+                  },
+                  "rates_percent": {
+                    "S": 32.362232844349215,
+                    "M": 34.175045327179824
+                  },
+                  "reduction_pp": -1.8128124828306138
+                },
+                "2024": {
+                  "checks": 383435,
+                  "failures": {
+                    "S": 127827,
+                    "M": 125747
+                  },
+                  "rates_percent": {
+                    "S": 33.33733227274505,
+                    "M": 32.794867448198524
+                  },
+                  "reduction_pp": 0.5424648245465333
+                },
+                "2025": {
+                  "checks": 386080,
+                  "failures": {
+                    "S": 108332,
+                    "M": 105876
+                  },
+                  "rates_percent": {
+                    "S": 28.05946953999171,
+                    "M": 27.42333195192706
+                  },
+                  "reduction_pp": 0.6361375880646498
+                }
+              },
+              "intervals": {
+                "56": {
+                  "pooled": {
+                    "ci95": [
+                      -0.7112332272680914,
+                      0.5660013996045383
+                    ],
+                    "valid_replicates": 20000
+                  },
+                  "by_window": {
+                    "2022": {
+                      "ci95": [
+                        -1.3431807176014683,
+                        1.966999498069405
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2023": {
+                      "ci95": [
+                        -4.615889953414784,
+                        0.8089011220261394
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024": {
+                      "ci95": [
+                        -1.228603903690678,
+                        3.2210469529323658
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2025": {
+                      "ci95": [
+                        -0.5810559104872832,
+                        1.780383047843947
+                      ],
+                      "valid_replicates": 20000
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "mae": {
+          "all": {
+            "S": 438.02145349066564,
+            "M": 438.78252009184877
+          }
+        }
+      },
+      "kan": {
+        "variants": {
+          "S": "perdida_mae",
+          "M": "perdida_mae"
+        },
+        "evaluation": {
+          "original": {
+            "eligible_observations": 64760,
+            "scored_observations": 64760,
+            "tolerance_by_window": {
+              "2022": 7.0200000000000005,
+              "2023": 7.15,
+              "2024": 8.5,
+              "2025": 9.18
+            },
+            "validation_iqr": {
+              "pooled": {
+                "checks": 1406715,
+                "failures": {
+                  "S": 596849,
+                  "M": 438588
+                },
+                "rates_percent": {
+                  "S": 42.428565843116765,
+                  "M": 31.17817041831501
+                },
+                "reduction_pp": 11.250395424801754
+              },
+              "by_rule": {
+                "Area@1.3": {
+                  "checks": 323800,
+                  "failures": {
+                    "S": 292942,
+                    "M": 217486
+                  },
+                  "rates_percent": {
+                    "S": 90.47004323656579,
+                    "M": 67.1667696108709
+                  },
+                  "reduction_pp": 23.303273625694874
+                },
+                "Territory.Precipitation@1.2": {
+                  "checks": 56230,
+                  "failures": {
+                    "S": 1925,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 3.4234394451360486,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 3.4234394451360486
+                },
+                "Territory.Humidity@0.04": {
+                  "checks": 323305,
+                  "failures": {
+                    "S": 0,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 0.0,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 0.0
+                },
+                "Area@1.4": {
+                  "checks": 323800,
+                  "failures": {
+                    "S": 299098,
+                    "M": 221102
+                  },
+                  "rates_percent": {
+                    "S": 92.37121680049414,
+                    "M": 68.28350833848054
+                  },
+                  "reduction_pp": 24.087708462013588
+                },
+                "Territory.Precipitation@1.3": {
+                  "checks": 56230,
+                  "failures": {
+                    "S": 2884,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 5.12893473234928,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 5.12893473234928
+                },
+                "Territory.Humidity@0.06": {
+                  "checks": 323350,
+                  "failures": {
+                    "S": 0,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 0.0,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 0.0
+                }
+              },
+              "by_window": {
+                "2022": {
+                  "checks": 273180,
+                  "failures": {
+                    "S": 115039,
+                    "M": 83842
+                  },
+                  "rates_percent": {
+                    "S": 42.11106230324328,
+                    "M": 30.691119408448643
+                  },
+                  "reduction_pp": 11.41994289479464
+                },
+                "2023": {
+                  "checks": 364020,
+                  "failures": {
+                    "S": 153519,
+                    "M": 119899
+                  },
+                  "rates_percent": {
+                    "S": 42.17323223998682,
+                    "M": 32.93747596285918
+                  },
+                  "reduction_pp": 9.23575627712763
+                },
+                "2024": {
+                  "checks": 383435,
+                  "failures": {
+                    "S": 167895,
+                    "M": 133631
+                  },
+                  "rates_percent": {
+                    "S": 43.78708255636548,
+                    "M": 34.851017773547014
+                  },
+                  "reduction_pp": 8.93606478281847
+                },
+                "2025": {
+                  "checks": 386080,
+                  "failures": {
+                    "S": 160396,
+                    "M": 101216
+                  },
+                  "rates_percent": {
+                    "S": 41.54475756319934,
+                    "M": 26.21632822213013
+                  },
+                  "reduction_pp": 15.328429341069208
+                }
+              },
+              "intervals": {
+                "56": {
+                  "pooled": {
+                    "ci95": [
+                      8.673645245881797,
+                      13.798956529598815
+                    ],
+                    "valid_replicates": 20000
+                  },
+                  "by_window": {
+                    "2022": {
+                      "ci95": [
+                        6.722633718142148,
+                        15.942286363950126
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2023": {
+                      "ci95": [
+                        5.978035377190723,
+                        12.074722036382864
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024": {
+                      "ci95": [
+                        2.8841859632552924,
+                        14.404727029724189
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2025": {
+                      "ci95": [
+                        8.765730389906803,
+                        21.988075746530626
+                      ],
+                      "valid_replicates": 20000
+                    }
+                  }
+                }
+              }
+            },
+            "area_zero_diagnostic": {
+              "S_zero_base_and_follow": 10153,
+              "M_zero_base_and_follow": 176214,
+              "S_positive_M_zero_base_with_positive_target": 169854,
+              "S_positive_M_zero_base_reduction": 139741,
+              "both_positive_base_checks": 464834,
+              "both_positive_base_S_failures": 451490,
+              "both_positive_base_M_failures": 435841
+            }
+          },
+          "revisada": {
+            "eligible_observations": 64760,
+            "scored_observations": 64760,
+            "tolerance_by_window": {
+              "2022": 7.0200000000000005,
+              "2023": 7.15,
+              "2024": 8.5,
+              "2025": 9.18
+            },
+            "validation_iqr": {
+              "pooled": {
+                "checks": 1406715,
+                "failures": {
+                  "S": 443166,
+                  "M": 440462
+                },
+                "rates_percent": {
+                  "S": 31.503609473134215,
+                  "M": 31.31138858972855
+                },
+                "reduction_pp": 0.19222088340566498
+              },
+              "by_rule": {
+                "Area@1.3": {
+                  "checks": 323800,
+                  "failures": {
+                    "S": 206702,
+                    "M": 214480
+                  },
+                  "rates_percent": {
+                    "S": 63.83631871525633,
+                    "M": 66.23841877702286
+                  },
+                  "reduction_pp": -2.4021000617665225
+                },
+                "Territory.Precipitation@1.2": {
+                  "checks": 56230,
+                  "failures": {
+                    "S": 1925,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 3.4234394451360486,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 3.4234394451360486
+                },
+                "Territory.Humidity@0.04": {
+                  "checks": 323305,
+                  "failures": {
+                    "S": 0,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 0.0,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 0.0
+                },
+                "Area@1.4": {
+                  "checks": 323800,
+                  "failures": {
+                    "S": 231655,
+                    "M": 225982
+                  },
+                  "rates_percent": {
+                    "S": 71.5426189005559,
+                    "M": 69.79061148857319
+                  },
+                  "reduction_pp": 1.7520074119827054
+                },
+                "Territory.Precipitation@1.3": {
+                  "checks": 56230,
+                  "failures": {
+                    "S": 2884,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 5.12893473234928,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 5.12893473234928
+                },
+                "Territory.Humidity@0.06": {
+                  "checks": 323350,
+                  "failures": {
+                    "S": 0,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 0.0,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 0.0
+                }
+              },
+              "by_window": {
+                "2022": {
+                  "checks": 273180,
+                  "failures": {
+                    "S": 86150,
+                    "M": 84824
+                  },
+                  "rates_percent": {
+                    "S": 31.53598360055641,
+                    "M": 31.05058935500403
+                  },
+                  "reduction_pp": 0.48539424555238303
+                },
+                "2023": {
+                  "checks": 364020,
+                  "failures": {
+                    "S": 119841,
+                    "M": 117330
+                  },
+                  "rates_percent": {
+                    "S": 32.92154277237515,
+                    "M": 32.231745508488544
+                  },
+                  "reduction_pp": 0.6897972638865997
+                },
+                "2024": {
+                  "checks": 383435,
+                  "failures": {
+                    "S": 124520,
+                    "M": 131207
+                  },
+                  "rates_percent": {
+                    "S": 32.47486536179535,
+                    "M": 34.21883761263317
+                  },
+                  "reduction_pp": -1.7439722508378213
+                },
+                "2025": {
+                  "checks": 386080,
+                  "failures": {
+                    "S": 112655,
+                    "M": 107101
+                  },
+                  "rates_percent": {
+                    "S": 29.1791856610029,
+                    "M": 27.74062370493162
+                  },
+                  "reduction_pp": 1.4385619560712806
+                }
+              },
+              "intervals": {
+                "56": {
+                  "pooled": {
+                    "ci95": [
+                      -1.5667233019544533,
+                      2.1855820307324776
+                    ],
+                    "valid_replicates": 20000
+                  },
+                  "by_window": {
+                    "2022": {
+                      "ci95": [
+                        -1.1908498887602335,
+                        2.1558718383782827
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2023": {
+                      "ci95": [
+                        -0.8988193238050249,
+                        2.4326115923081053
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024": {
+                      "ci95": [
+                        -4.580143812397606,
+                        0.9969234568686526
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2025": {
+                      "ci95": [
+                        -2.88327754811609,
+                        7.018298601496793
+                      ],
+                      "valid_replicates": 20000
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "mae": {
+          "all": {
+            "S": 438.6195471020693,
+            "M": 532.4352668223617
+          }
+        }
+      }
+    },
+    "sampling": {
+      "replicates": 20000,
+      "seed": 731013,
+      "coverage": "95% pointwise"
+    }
+  },
+  "reserva_2026": {
+    "variants": {
+      "S": "perdida_mae",
+      "M": "perdida_mae"
+    },
+    "evaluation": {
+      "original": {
+        "eligible_observations": 2012,
+        "scored_observations": 2012,
+        "tolerance_by_window": {
+          "2026": 6.4
+        },
+        "validation_iqr": {
+          "pooled": {
+            "checks": 45745,
+            "failures": {
+              "S": 20298,
+              "M": 18103
+            },
+            "rates_percent": {
+              "S": 44.37206252049404,
+              "M": 39.57372390425183
+            },
+            "reduction_pp": 4.798338616242212
+          },
+          "by_rule": {
+            "Area@1.3": {
+              "checks": 10060,
+              "failures": {
+                "S": 9842,
+                "M": 8740
+              },
+              "rates_percent": {
+                "S": 97.83300198807157,
+                "M": 86.87872763419483
+              },
+              "reduction_pp": 10.95427435387674
+            },
+            "Territory.Precipitation@1.2": {
+              "checks": 2835,
+              "failures": {
+                "S": 242,
+                "M": 175
+              },
+              "rates_percent": {
+                "S": 8.53615520282187,
+                "M": 6.172839506172839
+              },
+              "reduction_pp": 2.36331569664903
+            },
+            "Territory.Humidity@0.04": {
+              "checks": 9990,
+              "failures": {
+                "S": 0,
+                "M": 0
+              },
+              "rates_percent": {
+                "S": 0.0,
+                "M": 0.0
+              },
+              "reduction_pp": 0.0
+            },
+            "Area@1.4": {
+              "checks": 10060,
+              "failures": {
+                "S": 9910,
+                "M": 8968
+              },
+              "rates_percent": {
+                "S": 98.5089463220676,
+                "M": 89.14512922465208
+              },
+              "reduction_pp": 9.363817097415508
+            },
+            "Territory.Precipitation@1.3": {
+              "checks": 2835,
+              "failures": {
+                "S": 304,
+                "M": 220
+              },
+              "rates_percent": {
+                "S": 10.72310405643739,
+                "M": 7.760141093474426
+              },
+              "reduction_pp": 2.962962962962963
+            },
+            "Territory.Humidity@0.06": {
+              "checks": 9965,
+              "failures": {
+                "S": 0,
+                "M": 0
+              },
+              "rates_percent": {
+                "S": 0.0,
+                "M": 0.0
+              },
+              "reduction_pp": 0.0
+            }
+          },
+          "by_window": {
+            "2026": {
+              "checks": 45745,
+              "failures": {
+                "S": 20298,
+                "M": 18103
+              },
+              "rates_percent": {
+                "S": 44.37206252049404,
+                "M": 39.57372390425183
+              },
+              "reduction_pp": 4.798338616242212
+            }
+          },
+          "intervals": {
+            "7": {
+              "pooled": {
+                "ci95": [
+                  3.574262475949331,
+                  6.277998856405313
+                ],
+                "valid_replicates": 20000
+              },
+              "by_window": {
+                "2026": {
+                  "ci95": [
+                    3.574262475949331,
+                    6.277998856405313
+                  ],
+                  "valid_replicates": 20000
+                }
+              }
+            },
+            "14": {
+              "pooled": {
+                "ci95": [
+                  3.632351485834374,
+                  6.283585083509012
+                ],
+                "valid_replicates": 20000
+              },
+              "by_window": {
+                "2026": {
+                  "ci95": [
+                    3.632351485834374,
+                    6.283585083509012
+                  ],
+                  "valid_replicates": 20000
+                }
+              }
+            }
+          }
+        }
+      },
+      "revisada": {
+        "eligible_observations": 2012,
+        "scored_observations": 2012,
+        "tolerance_by_window": {
+          "2026": 6.4
+        },
+        "validation_iqr": {
+          "pooled": {
+            "checks": 45745,
+            "failures": {
+              "S": 15950,
+              "M": 14927
+            },
+            "rates_percent": {
+              "S": 34.86719860093999,
+              "M": 32.63088862170729
+            },
+            "reduction_pp": 2.2363099792327032
+          },
+          "by_rule": {
+            "Area@1.3": {
+              "checks": 10060,
+              "failures": {
+                "S": 7303,
+                "M": 6947
+              },
+              "rates_percent": {
+                "S": 72.59443339960238,
+                "M": 69.05566600397614
+              },
+              "reduction_pp": 3.5387673956262424
+            },
+            "Territory.Precipitation@1.2": {
+              "checks": 2835,
+              "failures": {
+                "S": 242,
+                "M": 175
+              },
+              "rates_percent": {
+                "S": 8.53615520282187,
+                "M": 6.172839506172839
+              },
+              "reduction_pp": 2.36331569664903
+            },
+            "Territory.Humidity@0.04": {
+              "checks": 9990,
+              "failures": {
+                "S": 0,
+                "M": 0
+              },
+              "rates_percent": {
+                "S": 0.0,
+                "M": 0.0
+              },
+              "reduction_pp": 0.0
+            },
+            "Area@1.4": {
+              "checks": 10060,
+              "failures": {
+                "S": 8101,
+                "M": 7585
+              },
+              "rates_percent": {
+                "S": 80.52683896620279,
+                "M": 75.3976143141153
+              },
+              "reduction_pp": 5.129224652087475
+            },
+            "Territory.Precipitation@1.3": {
+              "checks": 2835,
+              "failures": {
+                "S": 304,
+                "M": 220
+              },
+              "rates_percent": {
+                "S": 10.72310405643739,
+                "M": 7.760141093474426
+              },
+              "reduction_pp": 2.962962962962963
+            },
+            "Territory.Humidity@0.06": {
+              "checks": 9965,
+              "failures": {
+                "S": 0,
+                "M": 0
+              },
+              "rates_percent": {
+                "S": 0.0,
+                "M": 0.0
+              },
+              "reduction_pp": 0.0
+            }
+          },
+          "by_window": {
+            "2026": {
+              "checks": 45745,
+              "failures": {
+                "S": 15950,
+                "M": 14927
+              },
+              "rates_percent": {
+                "S": 34.86719860093999,
+                "M": 32.63088862170729
+              },
+              "reduction_pp": 2.2363099792327032
+            }
+          },
+          "intervals": {
+            "7": {
+              "pooled": {
+                "ci95": [
+                  0.8861082351417099,
+                  3.621014276627399
+                ],
+                "valid_replicates": 20000
+              },
+              "by_window": {
+                "2026": {
+                  "ci95": [
+                    0.8861082351417099,
+                    3.621014276627399
+                  ],
+                  "valid_replicates": 20000
+                }
+              }
+            },
+            "14": {
+              "pooled": {
+                "ci95": [
+                  0.9489047272482638,
+                  3.6233458045751545
+                ],
+                "valid_replicates": 20000
+              },
+              "by_window": {
+                "2026": {
+                  "ci95": [
+                    0.9489047272482638,
+                    3.6233458045751545
+                  ],
+                  "valid_replicates": 20000
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "mae": {
+      "all": {
+        "S": 478.0859996638881,
+        "M": 483.3286183802996
+      }
+    },
+    "target_dates": 38
+  },
+  "energigran": {
+    "chronology": {
+      "date_unit": "h",
+      "splits": {
+        "2024-10": {
+          "train": {
+            "observations": 3046,
+            "origin": [
+              "2024-04-17T11",
+              "2024-08-26T18"
+            ],
+            "target": [
+              "2024-04-18T11",
+              "2024-08-27T18"
+            ]
+          },
+          "validation": {
+            "observations": 398,
+            "origin": [
+              "2024-09-12T10",
+              "2024-09-28T23"
+            ],
+            "target": [
+              "2024-09-13T10",
+              "2024-09-29T23"
+            ]
+          },
+          "test": {
+            "observations": 608,
+            "origin": [
+              "2024-09-30T00",
+              "2024-10-29T16"
+            ],
+            "target": [
+              "2024-10-01T00",
+              "2024-10-30T16"
+            ]
+          }
+        },
+        "2024-11": {
+          "train": {
+            "observations": 3444,
+            "origin": [
+              "2024-04-17T11",
+              "2024-09-28T23"
+            ],
+            "target": [
+              "2024-04-18T11",
+              "2024-09-29T23"
+            ]
+          },
+          "validation": {
+            "observations": 608,
+            "origin": [
+              "2024-09-30T00",
+              "2024-10-29T16"
+            ],
+            "target": [
+              "2024-10-01T00",
+              "2024-10-30T16"
+            ]
+          },
+          "test": {
+            "observations": 589,
+            "origin": [
+              "2024-11-04T07",
+              "2024-11-29T23"
+            ],
+            "target": [
+              "2024-11-05T07",
+              "2024-11-30T23"
+            ]
+          }
+        },
+        "2024-12": {
+          "train": {
+            "observations": 4076,
+            "origin": [
+              "2024-04-17T11",
+              "2024-10-29T16"
+            ],
+            "target": [
+              "2024-04-18T11",
+              "2024-10-30T16"
+            ]
+          },
+          "validation": {
+            "observations": 565,
+            "origin": [
+              "2024-11-04T07",
+              "2024-11-28T23"
+            ],
+            "target": [
+              "2024-11-05T07",
+              "2024-11-29T23"
+            ]
+          },
+          "test": {
+            "observations": 744,
+            "origin": [
+              "2024-11-30T00",
+              "2024-12-30T23"
+            ],
+            "target": [
+              "2024-12-01T00",
+              "2024-12-31T23"
+            ]
+          }
+        },
+        "2025-01": {
+          "train": {
+            "observations": 4641,
+            "origin": [
+              "2024-04-17T11",
+              "2024-11-28T23"
+            ],
+            "target": [
+              "2024-04-18T11",
+              "2024-11-29T23"
+            ]
+          },
+          "validation": {
+            "observations": 720,
+            "origin": [
+              "2024-11-30T00",
+              "2024-12-29T23"
+            ],
+            "target": [
+              "2024-12-01T00",
+              "2024-12-30T23"
+            ]
+          },
+          "test": {
+            "observations": 676,
+            "origin": [
+              "2024-12-31T00",
+              "2025-01-29T09"
+            ],
+            "target": [
+              "2025-01-01T00",
+              "2025-01-30T09"
+            ]
+          }
+        }
+      },
+      "test_to_later_validation": [
+        {
+          "test_window": "2024-10",
+          "validation_window": "2024-11",
+          "shared_identifiers": 608
+        },
+        {
+          "test_window": "2024-10",
+          "validation_window": "2024-12",
+          "shared_identifiers": 0
+        },
+        {
+          "test_window": "2024-10",
+          "validation_window": "2025-01",
+          "shared_identifiers": 0
+        },
+        {
+          "test_window": "2024-11",
+          "validation_window": "2024-12",
+          "shared_identifiers": 565
+        },
+        {
+          "test_window": "2024-11",
+          "validation_window": "2025-01",
+          "shared_identifiers": 0
+        },
+        {
+          "test_window": "2024-12",
+          "validation_window": "2025-01",
+          "shared_identifiers": 720
+        }
+      ]
+    },
+    "models": {
+      "kan": {
+        "variants": {
+          "S": "prevision_meteo",
+          "M": "reglas_revisadas"
+        },
+        "evaluation": {
+          "revisada": {
+            "eligible_observations": 1665,
+            "scored_observations": 2617,
+            "tolerance_by_window": {
+              "2024-10": 34.69222499999999,
+              "2024-11": 23.730375,
+              "2024-12": 20.769900000000003,
+              "2025-01": 20.07075
+            },
+            "validation_iqr": {
+              "pooled": {
+                "checks": 16650,
+                "failures": {
+                  "S": 7495,
+                  "M": 0
+                },
+                "rates_percent": {
+                  "S": 45.01501501501502,
+                  "M": 0.0
+                },
+                "reduction_pp": 45.01501501501502
+              },
+              "by_rule": {
+                "Infecar.radiation_forecast@1.2": {
+                  "checks": 8325,
+                  "failures": {
+                    "S": 3489,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 41.909909909909906,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 41.909909909909906
+                },
+                "Infecar.radiation_forecast@1.3": {
+                  "checks": 8325,
+                  "failures": {
+                    "S": 4006,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 48.12012012012012,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 48.12012012012012
+                }
+              },
+              "by_window": {
+                "2024-10": {
+                  "checks": 4310,
+                  "failures": {
+                    "S": 1564,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 36.2877030162413,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 36.2877030162413
+                },
+                "2024-11": {
+                  "checks": 3950,
+                  "failures": {
+                    "S": 1717,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 43.46835443037975,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 43.46835443037975
+                },
+                "2024-12": {
+                  "checks": 4340,
+                  "failures": {
+                    "S": 2125,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 48.963133640552996,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 48.963133640552996
+                },
+                "2025-01": {
+                  "checks": 4050,
+                  "failures": {
+                    "S": 2089,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 51.58024691358025,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 51.58024691358025
+                }
+              },
+              "intervals": {
+                "7": {
+                  "pooled": {
+                    "ci95": [
+                      41.33450029922202,
+                      47.90102116409802
+                    ],
+                    "valid_replicates": 20000
+                  },
+                  "by_window": {
+                    "2024-10": {
+                      "ci95": [
+                        27.161723378398907,
+                        43.53564605185227
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-11": {
+                      "ci95": [
+                        38.415825008840166,
+                        48.70896765873688
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-12": {
+                      "ci95": [
+                        44.12442396313364,
+                        53.34101382488479
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2025-01": {
+                      "ci95": [
+                        46.56398104265403,
+                        55.54460179624519
+                      ],
+                      "valid_replicates": 20000
+                    }
+                  }
+                }
+              }
+            },
+            "zero": {
+              "pooled": {
+                "checks": 16650,
+                "failures": {
+                  "S": 12800,
+                  "M": 803
+                },
+                "rates_percent": {
+                  "S": 76.87687687687688,
+                  "M": 4.822822822822823
+                },
+                "reduction_pp": 72.05405405405405
+              },
+              "by_rule": {
+                "Infecar.radiation_forecast@1.2": {
+                  "checks": 8325,
+                  "failures": {
+                    "S": 6400,
+                    "M": 415
+                  },
+                  "rates_percent": {
+                    "S": 76.87687687687688,
+                    "M": 4.984984984984985
+                  },
+                  "reduction_pp": 71.89189189189189
+                },
+                "Infecar.radiation_forecast@1.3": {
+                  "checks": 8325,
+                  "failures": {
+                    "S": 6400,
+                    "M": 388
+                  },
+                  "rates_percent": {
+                    "S": 76.87687687687688,
+                    "M": 4.66066066066066
+                  },
+                  "reduction_pp": 72.21621621621621
+                }
+              },
+              "by_window": {
+                "2024-10": {
+                  "checks": 4310,
+                  "failures": {
+                    "S": 3102,
+                    "M": 236
+                  },
+                  "rates_percent": {
+                    "S": 71.97215777262181,
+                    "M": 5.475638051044084
+                  },
+                  "reduction_pp": 66.49651972157773
+                },
+                "2024-11": {
+                  "checks": 3950,
+                  "failures": {
+                    "S": 3036,
+                    "M": 94
+                  },
+                  "rates_percent": {
+                    "S": 76.86075949367088,
+                    "M": 2.3797468354430378
+                  },
+                  "reduction_pp": 74.48101265822785
+                },
+                "2024-12": {
+                  "checks": 4340,
+                  "failures": {
+                    "S": 3610,
+                    "M": 343
+                  },
+                  "rates_percent": {
+                    "S": 83.17972350230414,
+                    "M": 7.903225806451613
+                  },
+                  "reduction_pp": 75.27649769585254
+                },
+                "2025-01": {
+                  "checks": 4050,
+                  "failures": {
+                    "S": 3052,
+                    "M": 130
+                  },
+                  "rates_percent": {
+                    "S": 75.35802469135803,
+                    "M": 3.2098765432098766
+                  },
+                  "reduction_pp": 72.14814814814815
+                }
+              },
+              "intervals": {
+                "7": {
+                  "pooled": {
+                    "ci95": [
+                      69.16267153370832,
+                      75.28837260503082
+                    ],
+                    "valid_replicates": 20000
+                  },
+                  "by_window": {
+                    "2024-10": {
+                      "ci95": [
+                        62.249376741653414,
+                        70.782335644451
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-11": {
+                      "ci95": [
+                        70.3217623151204,
+                        78.24661041982054
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-12": {
+                      "ci95": [
+                        68.36405529953917,
+                        82.94930875576037
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2025-01": {
+                      "ci95": [
+                        67.2505769988554,
+                        77.11394881000278
+                      ],
+                      "valid_replicates": 20000
+                    }
+                  }
+                }
+              }
+            },
+            "response_by_rule": {
+              "Infecar.radiation_forecast@1.2": {
+                "eligible_hours": 1665,
+                "eligible_checks": 8325,
+                "S": {
+                  "counts": {
+                    "decreases": 6400,
+                    "ties": 1910,
+                    "increases": 15
+                  },
+                  "fractions": {
+                    "decreases": 0.7687687687687688,
+                    "ties": 0.22942942942942943,
+                    "increases": 0.0018018018018018018
+                  },
+                  "quantiles_Wh": {
+                    "5": -121.52783954952609,
+                    "25": -52.54431729370708,
+                    "50": -14.190540845096166,
+                    "75": -0.4752167414501258,
+                    "95": 0.0
+                  },
+                  "mean_absolute_change_Wh": 33.24967569166703
+                },
+                "M": {
+                  "counts": {
+                    "decreases": 415,
+                    "ties": 2041,
+                    "increases": 5869
+                  },
+                  "fractions": {
+                    "decreases": 0.04984984984984985,
+                    "ties": 0.24516516516516518,
+                    "increases": 0.704984984984985
+                  },
+                  "quantiles_Wh": {
+                    "5": 0.0,
+                    "25": 0.0,
+                    "50": 2.6534633503854366,
+                    "75": 8.84915982792154,
+                    "95": 24.11871354851909
+                  },
+                  "mean_absolute_change_Wh": 6.147858660540616
+                }
+              },
+              "Infecar.radiation_forecast@1.3": {
+                "eligible_hours": 1665,
+                "eligible_checks": 8325,
+                "S": {
+                  "counts": {
+                    "decreases": 6400,
+                    "ties": 1910,
+                    "increases": 15
+                  },
+                  "fractions": {
+                    "decreases": 0.7687687687687688,
+                    "ties": 0.22942942942942943,
+                    "increases": 0.0018018018018018018
+                  },
+                  "quantiles_Wh": {
+                    "5": -177.32293176095226,
+                    "25": -79.07543492822879,
+                    "50": -21.894971959870418,
+                    "75": -0.7128440014645463,
+                    "95": 0.0
+                  },
+                  "mean_absolute_change_Wh": 49.14972560914113
+                },
+                "M": {
+                  "counts": {
+                    "decreases": 388,
+                    "ties": 2038,
+                    "increases": 5899
+                  },
+                  "fractions": {
+                    "decreases": 0.04660660660660661,
+                    "ties": 0.2448048048048048,
+                    "increases": 0.7085885885885886
+                  },
+                  "quantiles_Wh": {
+                    "5": 0.0,
+                    "25": 0.0,
+                    "50": 3.899268777156294,
+                    "75": 13.223635901883426,
+                    "95": 34.967198874045145
+                  },
+                  "mean_absolute_change_Wh": 8.96305904357335
+                }
+              }
+            },
+            "flat_control": {
+              "failures": 0,
+              "eligible_checks": 16650,
+              "change_Wh": 0,
+              "base_forecast": "S",
+              "base_mae_Wh": 442.415214802014
+            }
+          },
+          "revisada_daylight": {
+            "eligible_observations": 1167,
+            "scored_observations": 1167,
+            "tolerance_by_window": {
+              "2024-10": 34.69222499999999,
+              "2024-11": 23.730375,
+              "2024-12": 20.769900000000003,
+              "2025-01": 20.07075
+            },
+            "validation_iqr": {
+              "pooled": {
+                "checks": 11670,
+                "failures": {
+                  "S": 7491,
+                  "M": 0
+                },
+                "rates_percent": {
+                  "S": 64.19023136246787,
+                  "M": 0.0
+                },
+                "reduction_pp": 64.19023136246787
+              },
+              "by_rule": {
+                "Infecar.radiation_forecast@1.2": {
+                  "checks": 5835,
+                  "failures": {
+                    "S": 3489,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 59.79434447300771,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 59.79434447300771
+                },
+                "Infecar.radiation_forecast@1.3": {
+                  "checks": 5835,
+                  "failures": {
+                    "S": 4002,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 68.58611825192801,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 68.58611825192801
+                }
+              },
+              "by_window": {
+                "2024-10": {
+                  "checks": 2980,
+                  "failures": {
+                    "S": 1564,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 52.48322147651007,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 52.48322147651007
+                },
+                "2024-11": {
+                  "checks": 2700,
+                  "failures": {
+                    "S": 1716,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 63.55555555555556,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 63.55555555555556
+                },
+                "2024-12": {
+                  "checks": 3100,
+                  "failures": {
+                    "S": 2122,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 68.45161290322581,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 68.45161290322581
+                },
+                "2025-01": {
+                  "checks": 2890,
+                  "failures": {
+                    "S": 2089,
+                    "M": 0
+                  },
+                  "rates_percent": {
+                    "S": 72.28373702422145,
+                    "M": 0.0
+                  },
+                  "reduction_pp": 72.28373702422145
+                }
+              },
+              "intervals": {
+                "7": {
+                  "pooled": {
+                    "ci95": [
+                      59.26654290194155,
+                      67.79949883801255
+                    ],
+                    "valid_replicates": 20000
+                  },
+                  "by_window": {
+                    "2024-10": {
+                      "ci95": [
+                        40.81908090894097,
+                        61.30996904952076
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-11": {
+                      "ci95": [
+                        57.13167019027484,
+                        69.73684210526316
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-12": {
+                      "ci95": [
+                        61.774193548387096,
+                        74.45161290322581
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2025-01": {
+                      "ci95": [
+                        65.24639329029735,
+                        77.8406861556369
+                      ],
+                      "valid_replicates": 20000
+                    }
+                  }
+                }
+              }
+            },
+            "zero": {
+              "pooled": {
+                "checks": 11670,
+                "failures": {
+                  "S": 10822,
+                  "M": 261
+                },
+                "rates_percent": {
+                  "S": 92.73350471293917,
+                  "M": 2.236503856041131
+                },
+                "reduction_pp": 90.49700085689803
+              },
+              "by_rule": {
+                "Infecar.radiation_forecast@1.2": {
+                  "checks": 5835,
+                  "failures": {
+                    "S": 5411,
+                    "M": 138
+                  },
+                  "rates_percent": {
+                    "S": 92.73350471293917,
+                    "M": 2.365038560411311
+                  },
+                  "reduction_pp": 90.36846615252784
+                },
+                "Infecar.radiation_forecast@1.3": {
+                  "checks": 5835,
+                  "failures": {
+                    "S": 5411,
+                    "M": 123
+                  },
+                  "rates_percent": {
+                    "S": 92.73350471293917,
+                    "M": 2.107969151670951
+                  },
+                  "reduction_pp": 90.62553556126821
+                }
+              },
+              "by_window": {
+                "2024-10": {
+                  "checks": 2980,
+                  "failures": {
+                    "S": 2704,
+                    "M": 118
+                  },
+                  "rates_percent": {
+                    "S": 90.73825503355705,
+                    "M": 3.959731543624161
+                  },
+                  "reduction_pp": 86.77852348993288
+                },
+                "2024-11": {
+                  "checks": 2700,
+                  "failures": {
+                    "S": 2582,
+                    "M": 54
+                  },
+                  "rates_percent": {
+                    "S": 95.62962962962963,
+                    "M": 2.0
+                  },
+                  "reduction_pp": 93.62962962962963
+                },
+                "2024-12": {
+                  "checks": 3100,
+                  "failures": {
+                    "S": 2936,
+                    "M": 71
+                  },
+                  "rates_percent": {
+                    "S": 94.70967741935483,
+                    "M": 2.2903225806451615
+                  },
+                  "reduction_pp": 92.41935483870968
+                },
+                "2025-01": {
+                  "checks": 2890,
+                  "failures": {
+                    "S": 2600,
+                    "M": 18
+                  },
+                  "rates_percent": {
+                    "S": 89.96539792387543,
+                    "M": 0.6228373702422145
+                  },
+                  "reduction_pp": 89.34256055363322
+                }
+              },
+              "intervals": {
+                "7": {
+                  "pooled": {
+                    "ci95": [
+                      88.41646328958163,
+                      92.37027125071269
+                    ],
+                    "valid_replicates": 20000
+                  },
+                  "by_window": {
+                    "2024-10": {
+                      "ci95": [
+                        79.9382325363338,
+                        92.93297297927673
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-11": {
+                      "ci95": [
+                        91.22676579925651,
+                        96.34328358208955
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-12": {
+                      "ci95": [
+                        89.70967741935483,
+                        94.87096774193549
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2025-01": {
+                      "ci95": [
+                        87.11861390916219,
+                        91.45907473309609
+                      ],
+                      "valid_replicates": 20000
+                    }
+                  }
+                }
+              }
+            },
+            "response_by_rule": {
+              "Infecar.radiation_forecast@1.2": {
+                "eligible_hours": 1167,
+                "eligible_checks": 5835,
+                "S": {
+                  "counts": {
+                    "decreases": 5411,
+                    "ties": 417,
+                    "increases": 7
+                  },
+                  "fractions": {
+                    "decreases": 0.9273350471293916,
+                    "ties": 0.07146529562982006,
+                    "increases": 0.001199657240788346
+                  },
+                  "quantiles_Wh": {
+                    "5": -134.68579078109087,
+                    "25": -72.78126672629242,
+                    "50": -35.40104051610433,
+                    "75": -10.630925102052288,
+                    "95": 0.0
+                  },
+                  "mean_absolute_change_Wh": 46.916170180558986
+                },
+                "M": {
+                  "counts": {
+                    "decreases": 138,
+                    "ties": 500,
+                    "increases": 5197
+                  },
+                  "fractions": {
+                    "decreases": 0.02365038560411311,
+                    "ties": 0.0856898029134533,
+                    "increases": 0.8906598114824336
+                  },
+                  "quantiles_Wh": {
+                    "5": 0.0,
+                    "25": 1.8703040956338555,
+                    "50": 5.52251041274485,
+                    "75": 12.599647117517861,
+                    "95": 27.24113574510848
+                  },
+                  "mean_absolute_change_Wh": 8.591292328138131
+                }
+              },
+              "Infecar.radiation_forecast@1.3": {
+                "eligible_hours": 1167,
+                "eligible_checks": 5835,
+                "S": {
+                  "counts": {
+                    "decreases": 5411,
+                    "ties": 417,
+                    "increases": 7
+                  },
+                  "fractions": {
+                    "decreases": 0.9273350471293916,
+                    "ties": 0.07146529562982006,
+                    "increases": 0.001199657240788346
+                  },
+                  "quantiles_Wh": {
+                    "5": -195.6554215281194,
+                    "25": -108.38577730704128,
+                    "50": -53.88018672578028,
+                    "75": -16.388139657284967,
+                    "95": 0.0
+                  },
+                  "mean_absolute_change_Wh": 69.3342100769473
+                },
+                "M": {
+                  "counts": {
+                    "decreases": 123,
+                    "ties": 498,
+                    "increases": 5214
+                  },
+                  "fractions": {
+                    "decreases": 0.021079691516709513,
+                    "ties": 0.08534704370179949,
+                    "increases": 0.893573264781491
+                  },
+                  "quantiles_Wh": {
+                    "5": 0.0,
+                    "25": 2.7776568858325845,
+                    "50": 8.203845035880818,
+                    "75": 18.29969796085743,
+                    "95": 38.96728167738765
+                  },
+                  "mean_absolute_change_Wh": 12.512985595549498
+                }
+              }
+            },
+            "flat_control": {
+              "failures": 0,
+              "eligible_checks": 11670,
+              "change_Wh": 0,
+              "base_forecast": "S",
+              "base_mae_Wh": 957.3569493281603
+            }
+          }
+        },
+        "mae": {
+          "all": {
+            "S": 442.415214802014,
+            "M": 442.5567429200056
+          },
+          "daylight": {
+            "S": 957.3569493281603,
+            "M": 958.5430687663919
+          }
+        },
+        "mae_gain": {
+          "all": {
+            "ganancia_mae": -0.14152811799159587,
+            "ic": [
+              -7.206874170193441,
+              7.491143904462309
+            ],
+            "replicas_validas": 20000,
+            "familia": 48,
+            "bloque_dias": 7
+          },
+          "daylight": {
+            "ganancia_mae": -1.1861194382316027,
+            "ic": [
+              -18.468609988659633,
+              12.912990958282334
+            ],
+            "replicas_validas": 20000,
+            "familia": 48,
+            "bloque_dias": 7
+          }
+        }
+      },
+      "tabnet": {
+        "variants": {
+          "S": "prevision_meteo",
+          "M": "reglas_revisadas"
+        },
+        "evaluation": {
+          "revisada": {
+            "eligible_observations": 1665,
+            "scored_observations": 2617,
+            "tolerance_by_window": {
+              "2024-10": 34.69222499999999,
+              "2024-11": 23.730375,
+              "2024-12": 20.769900000000003,
+              "2025-01": 20.07075
+            },
+            "validation_iqr": {
+              "pooled": {
+                "checks": 16650,
+                "failures": {
+                  "S": 6019,
+                  "M": 3368
+                },
+                "rates_percent": {
+                  "S": 36.150150150150154,
+                  "M": 20.22822822822823
+                },
+                "reduction_pp": 15.921921921921921
+              },
+              "by_rule": {
+                "Infecar.radiation_forecast@1.2": {
+                  "checks": 8325,
+                  "failures": {
+                    "S": 2829,
+                    "M": 1521
+                  },
+                  "rates_percent": {
+                    "S": 33.98198198198198,
+                    "M": 18.27027027027027
+                  },
+                  "reduction_pp": 15.711711711711711
+                },
+                "Infecar.radiation_forecast@1.3": {
+                  "checks": 8325,
+                  "failures": {
+                    "S": 3190,
+                    "M": 1847
+                  },
+                  "rates_percent": {
+                    "S": 38.31831831831832,
+                    "M": 22.186186186186188
+                  },
+                  "reduction_pp": 16.13213213213213
+                }
+              },
+              "by_window": {
+                "2024-10": {
+                  "checks": 4310,
+                  "failures": {
+                    "S": 1252,
+                    "M": 659
+                  },
+                  "rates_percent": {
+                    "S": 29.048723897911835,
+                    "M": 15.29002320185615
+                  },
+                  "reduction_pp": 13.758700696055685
+                },
+                "2024-11": {
+                  "checks": 3950,
+                  "failures": {
+                    "S": 1666,
+                    "M": 994
+                  },
+                  "rates_percent": {
+                    "S": 42.177215189873415,
+                    "M": 25.164556962025316
+                  },
+                  "reduction_pp": 17.0126582278481
+                },
+                "2024-12": {
+                  "checks": 4340,
+                  "failures": {
+                    "S": 1511,
+                    "M": 796
+                  },
+                  "rates_percent": {
+                    "S": 34.815668202764975,
+                    "M": 18.341013824884794
+                  },
+                  "reduction_pp": 16.474654377880185
+                },
+                "2025-01": {
+                  "checks": 4050,
+                  "failures": {
+                    "S": 1590,
+                    "M": 919
+                  },
+                  "rates_percent": {
+                    "S": 39.25925925925926,
+                    "M": 22.691358024691358
+                  },
+                  "reduction_pp": 16.567901234567902
+                }
+              },
+              "intervals": {
+                "7": {
+                  "pooled": {
+                    "ci95": [
+                      12.173104196643207,
+                      19.91768936773982
+                    ],
+                    "valid_replicates": 20000
+                  },
+                  "by_window": {
+                    "2024-10": {
+                      "ci95": [
+                        3.986756542218204,
+                        24.476888189842104
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-11": {
+                      "ci95": [
+                        12.199964539007091,
+                        22.13917525773196
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-12": {
+                      "ci95": [
+                        10.32258064516129,
+                        22.92626728110599
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2025-01": {
+                      "ci95": [
+                        10.943291983738142,
+                        21.536572369695794
+                      ],
+                      "valid_replicates": 20000
+                    }
+                  }
+                }
+              }
+            },
+            "zero": {
+              "pooled": {
+                "checks": 16650,
+                "failures": {
+                  "S": 10565,
+                  "M": 7362
+                },
+                "rates_percent": {
+                  "S": 63.453453453453456,
+                  "M": 44.21621621621622
+                },
+                "reduction_pp": 19.237237237237238
+              },
+              "by_rule": {
+                "Infecar.radiation_forecast@1.2": {
+                  "checks": 8325,
+                  "failures": {
+                    "S": 5279,
+                    "M": 3679
+                  },
+                  "rates_percent": {
+                    "S": 63.411411411411414,
+                    "M": 44.192192192192195
+                  },
+                  "reduction_pp": 19.21921921921922
+                },
+                "Infecar.radiation_forecast@1.3": {
+                  "checks": 8325,
+                  "failures": {
+                    "S": 5286,
+                    "M": 3683
+                  },
+                  "rates_percent": {
+                    "S": 63.4954954954955,
+                    "M": 44.24024024024024
+                  },
+                  "reduction_pp": 19.255255255255257
+                }
+              },
+              "by_window": {
+                "2024-10": {
+                  "checks": 4310,
+                  "failures": {
+                    "S": 2658,
+                    "M": 1855
+                  },
+                  "rates_percent": {
+                    "S": 61.67053364269142,
+                    "M": 43.03944315545244
+                  },
+                  "reduction_pp": 18.63109048723898
+                },
+                "2024-11": {
+                  "checks": 3950,
+                  "failures": {
+                    "S": 2571,
+                    "M": 1837
+                  },
+                  "rates_percent": {
+                    "S": 65.0886075949367,
+                    "M": 46.50632911392405
+                  },
+                  "reduction_pp": 18.582278481012658
+                },
+                "2024-12": {
+                  "checks": 4340,
+                  "failures": {
+                    "S": 2654,
+                    "M": 1727
+                  },
+                  "rates_percent": {
+                    "S": 61.1520737327189,
+                    "M": 39.7926267281106
+                  },
+                  "reduction_pp": 21.359447004608295
+                },
+                "2025-01": {
+                  "checks": 4050,
+                  "failures": {
+                    "S": 2682,
+                    "M": 1943
+                  },
+                  "rates_percent": {
+                    "S": 66.22222222222223,
+                    "M": 47.97530864197531
+                  },
+                  "reduction_pp": 18.246913580246915
+                }
+              },
+              "intervals": {
+                "7": {
+                  "pooled": {
+                    "ci95": [
+                      14.890765475988939,
+                      24.263006504217532
+                    ],
+                    "valid_replicates": 20000
+                  },
+                  "by_window": {
+                    "2024-10": {
+                      "ci95": [
+                        7.094402105119411,
+                        31.739225158662492
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-11": {
+                      "ci95": [
+                        12.380923763736265,
+                        25.294153868443924
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-12": {
+                      "ci95": [
+                        12.71889400921659,
+                        30.18433179723502
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2025-01": {
+                      "ci95": [
+                        13.798038151364764,
+                        22.668330792190506
+                      ],
+                      "valid_replicates": 20000
+                    }
+                  }
+                }
+              }
+            },
+            "response_by_rule": {
+              "Infecar.radiation_forecast@1.2": {
+                "eligible_hours": 1665,
+                "eligible_checks": 8325,
+                "S": {
+                  "counts": {
+                    "decreases": 5279,
+                    "ties": 1496,
+                    "increases": 1550
+                  },
+                  "fractions": {
+                    "decreases": 0.6341141141141141,
+                    "ties": 0.1796996996996997,
+                    "increases": 0.18618618618618618
+                  },
+                  "quantiles_Wh": {
+                    "5": -158.30013524360928,
+                    "25": -44.6130258138478,
+                    "50": -4.28805757518856,
+                    "75": 0.0,
+                    "95": 10.906147006310285
+                  },
+                  "mean_absolute_change_Wh": 36.86492318153941
+                },
+                "M": {
+                  "counts": {
+                    "decreases": 3679,
+                    "ties": 1738,
+                    "increases": 2908
+                  },
+                  "fractions": {
+                    "decreases": 0.4419219219219219,
+                    "ties": 0.20876876876876876,
+                    "increases": 0.3493093093093093
+                  },
+                  "quantiles_Wh": {
+                    "5": -87.62272874772516,
+                    "25": -11.886652001738526,
+                    "50": 0.0,
+                    "75": 2.0439140533467253,
+                    "95": 27.107852919459756
+                  },
+                  "mean_absolute_change_Wh": 20.904914347779336
+                }
+              },
+              "Infecar.radiation_forecast@1.3": {
+                "eligible_hours": 1665,
+                "eligible_checks": 8325,
+                "S": {
+                  "counts": {
+                    "decreases": 5286,
+                    "ties": 1495,
+                    "increases": 1544
+                  },
+                  "fractions": {
+                    "decreases": 0.6349549549549549,
+                    "ties": 0.17957957957957957,
+                    "increases": 0.18546546546546547
+                  },
+                  "quantiles_Wh": {
+                    "5": -235.40094948241494,
+                    "25": -67.28538647688902,
+                    "50": -6.58856523575264,
+                    "75": 0.0,
+                    "95": 15.51561119502742
+                  },
+                  "mean_absolute_change_Wh": 55.284629947033764
+                },
+                "M": {
+                  "counts": {
+                    "decreases": 3683,
+                    "ties": 1734,
+                    "increases": 2908
+                  },
+                  "fractions": {
+                    "decreases": 0.4424024024024024,
+                    "ties": 0.2082882882882883,
+                    "increases": 0.3493093093093093
+                  },
+                  "quantiles_Wh": {
+                    "5": -128.84329864016163,
+                    "25": -17.429978411346838,
+                    "50": 0.0,
+                    "75": 3.0063176880062383,
+                    "95": 39.71976296362299
+                  },
+                  "mean_absolute_change_Wh": 30.93226872886863
+                }
+              }
+            },
+            "flat_control": {
+              "failures": 0,
+              "eligible_checks": 16650,
+              "change_Wh": 0,
+              "base_forecast": "S",
+              "base_mae_Wh": 484.36894878292026
+            }
+          },
+          "revisada_daylight": {
+            "eligible_observations": 1167,
+            "scored_observations": 1167,
+            "tolerance_by_window": {
+              "2024-10": 34.69222499999999,
+              "2024-11": 23.730375,
+              "2024-12": 20.769900000000003,
+              "2025-01": 20.07075
+            },
+            "validation_iqr": {
+              "pooled": {
+                "checks": 11670,
+                "failures": {
+                  "S": 5975,
+                  "M": 3363
+                },
+                "rates_percent": {
+                  "S": 51.19965724078835,
+                  "M": 28.817480719794343
+                },
+                "reduction_pp": 22.382176520994
+              },
+              "by_rule": {
+                "Infecar.radiation_forecast@1.2": {
+                  "checks": 5835,
+                  "failures": {
+                    "S": 2817,
+                    "M": 1520
+                  },
+                  "rates_percent": {
+                    "S": 48.27763496143959,
+                    "M": 26.049700085689803
+                  },
+                  "reduction_pp": 22.227934875749785
+                },
+                "Infecar.radiation_forecast@1.3": {
+                  "checks": 5835,
+                  "failures": {
+                    "S": 3158,
+                    "M": 1843
+                  },
+                  "rates_percent": {
+                    "S": 54.12167952013711,
+                    "M": 31.585261353898886
+                  },
+                  "reduction_pp": 22.536418166238217
+                }
+              },
+              "by_window": {
+                "2024-10": {
+                  "checks": 2980,
+                  "failures": {
+                    "S": 1250,
+                    "M": 657
+                  },
+                  "rates_percent": {
+                    "S": 41.946308724832214,
+                    "M": 22.046979865771814
+                  },
+                  "reduction_pp": 19.899328859060404
+                },
+                "2024-11": {
+                  "checks": 2700,
+                  "failures": {
+                    "S": 1637,
+                    "M": 991
+                  },
+                  "rates_percent": {
+                    "S": 60.629629629629626,
+                    "M": 36.7037037037037
+                  },
+                  "reduction_pp": 23.925925925925927
+                },
+                "2024-12": {
+                  "checks": 3100,
+                  "failures": {
+                    "S": 1498,
+                    "M": 796
+                  },
+                  "rates_percent": {
+                    "S": 48.32258064516129,
+                    "M": 25.677419354838708
+                  },
+                  "reduction_pp": 22.64516129032258
+                },
+                "2025-01": {
+                  "checks": 2890,
+                  "failures": {
+                    "S": 1590,
+                    "M": 919
+                  },
+                  "rates_percent": {
+                    "S": 55.017301038062286,
+                    "M": 31.79930795847751
+                  },
+                  "reduction_pp": 23.217993079584776
+                }
+              },
+              "intervals": {
+                "7": {
+                  "pooled": {
+                    "ci95": [
+                      17.190975887942084,
+                      27.85845588235294
+                    ],
+                    "valid_replicates": 20000
+                  },
+                  "by_window": {
+                    "2024-10": {
+                      "ci95": [
+                        5.902214776070612,
+                        34.80395339954163
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-11": {
+                      "ci95": [
+                        17.047907581348543,
+                        30.622767857142854
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-12": {
+                      "ci95": [
+                        14.32258064516129,
+                        31.484677419354767
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2025-01": {
+                      "ci95": [
+                        15.333275261324042,
+                        30.161906063138936
+                      ],
+                      "valid_replicates": 20000
+                    }
+                  }
+                }
+              }
+            },
+            "zero": {
+              "pooled": {
+                "checks": 11670,
+                "failures": {
+                  "S": 8821,
+                  "M": 6275
+                },
+                "rates_percent": {
+                  "S": 75.58697514995715,
+                  "M": 53.77035132819194
+                },
+                "reduction_pp": 21.81662382176521
+              },
+              "by_rule": {
+                "Infecar.radiation_forecast@1.2": {
+                  "checks": 5835,
+                  "failures": {
+                    "S": 4407,
+                    "M": 3134
+                  },
+                  "rates_percent": {
+                    "S": 75.52699228791774,
+                    "M": 53.71036846615253
+                  },
+                  "reduction_pp": 21.81662382176521
+                },
+                "Infecar.radiation_forecast@1.3": {
+                  "checks": 5835,
+                  "failures": {
+                    "S": 4414,
+                    "M": 3141
+                  },
+                  "rates_percent": {
+                    "S": 75.64695801199657,
+                    "M": 53.83033419023136
+                  },
+                  "reduction_pp": 21.81662382176521
+                }
+              },
+              "by_window": {
+                "2024-10": {
+                  "checks": 2980,
+                  "failures": {
+                    "S": 2215,
+                    "M": 1570
+                  },
+                  "rates_percent": {
+                    "S": 74.32885906040268,
+                    "M": 52.68456375838926
+                  },
+                  "reduction_pp": 21.644295302013422
+                },
+                "2024-11": {
+                  "checks": 2700,
+                  "failures": {
+                    "S": 2142,
+                    "M": 1511
+                  },
+                  "rates_percent": {
+                    "S": 79.33333333333333,
+                    "M": 55.96296296296296
+                  },
+                  "reduction_pp": 23.37037037037037
+                },
+                "2024-12": {
+                  "checks": 3100,
+                  "failures": {
+                    "S": 2108,
+                    "M": 1453
+                  },
+                  "rates_percent": {
+                    "S": 68.0,
+                    "M": 46.87096774193548
+                  },
+                  "reduction_pp": 21.129032258064516
+                },
+                "2025-01": {
+                  "checks": 2890,
+                  "failures": {
+                    "S": 2356,
+                    "M": 1741
+                  },
+                  "rates_percent": {
+                    "S": 81.52249134948097,
+                    "M": 60.24221453287197
+                  },
+                  "reduction_pp": 21.280276816608996
+                }
+              },
+              "intervals": {
+                "7": {
+                  "pooled": {
+                    "ci95": [
+                      16.547412570976626,
+                      29.06226057676738
+                    ],
+                    "valid_replicates": 20000
+                  },
+                  "by_window": {
+                    "2024-10": {
+                      "ci95": [
+                        7.6981002399014455,
+                        38.98886508770511
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-11": {
+                      "ci95": [
+                        13.954350517287116,
+                        32.92861721611722
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2024-12": {
+                      "ci95": [
+                        11.483870967741936,
+                        32.516129032258064
+                      ],
+                      "valid_replicates": 20000
+                    },
+                    "2025-01": {
+                      "ci95": [
+                        14.390243902439025,
+                        28.006538661976418
+                      ],
+                      "valid_replicates": 20000
+                    }
+                  }
+                }
+              }
+            },
+            "response_by_rule": {
+              "Infecar.radiation_forecast@1.2": {
+                "eligible_hours": 1167,
+                "eligible_checks": 5835,
+                "S": {
+                  "counts": {
+                    "decreases": 4407,
+                    "ties": 396,
+                    "increases": 1032
+                  },
+                  "fractions": {
+                    "decreases": 0.7552699228791774,
+                    "ties": 0.067866323907455,
+                    "increases": 0.1768637532133676
+                  },
+                  "quantiles_Wh": {
+                    "5": -186.42833656454033,
+                    "25": -70.3952687460137,
+                    "50": -21.530370896849718,
+                    "75": -0.08827575969928603,
+                    "95": 16.723906220114078
+                  },
+                  "mean_absolute_change_Wh": 51.80726566001546
+                },
+                "M": {
+                  "counts": {
+                    "decreases": 3134,
+                    "ties": 437,
+                    "increases": 2264
+                  },
+                  "fractions": {
+                    "decreases": 0.5371036846615252,
+                    "ties": 0.07489288774635819,
+                    "increases": 0.38800342759211653
+                  },
+                  "quantiles_Wh": {
+                    "5": -108.75511365155849,
+                    "25": -25.804818739062284,
+                    "50": -1.0449554868037012,
+                    "75": 6.374237914150626,
+                    "95": 33.20364004145368
+                  },
+                  "mean_absolute_change_Wh": 29.31915746150536
+                }
+              },
+              "Infecar.radiation_forecast@1.3": {
+                "eligible_hours": 1167,
+                "eligible_checks": 5835,
+                "S": {
+                  "counts": {
+                    "decreases": 4414,
+                    "ties": 395,
+                    "increases": 1026
+                  },
+                  "fractions": {
+                    "decreases": 0.7564695801199657,
+                    "ties": 0.0676949443016281,
+                    "increases": 0.17583547557840618
+                  },
+                  "quantiles_Wh": {
+                    "5": -280.02757180673655,
+                    "25": -105.37223837770534,
+                    "50": -32.59078649315961,
+                    "75": -0.1877028682640116,
+                    "95": 24.05251131167188
+                  },
+                  "mean_absolute_change_Wh": 77.69169517649995
+                },
+                "M": {
+                  "counts": {
+                    "decreases": 3141,
+                    "ties": 436,
+                    "increases": 2258
+                  },
+                  "fractions": {
+                    "decreases": 0.5383033419023137,
+                    "ties": 0.07472150814053127,
+                    "increases": 0.3869751499571551
+                  },
+                  "quantiles_Wh": {
+                    "5": -162.3699511962755,
+                    "25": -38.07532943431306,
+                    "50": -1.5944638032660805,
+                    "75": 9.425018703024875,
+                    "95": 49.152161711996285
+                  },
+                  "mean_absolute_change_Wh": 43.375210525676614
+                }
+              }
+            },
+            "flat_control": {
+              "failures": 0,
+              "eligible_checks": 11670,
+              "change_Wh": 0,
+              "base_forecast": "S",
+              "base_mae_Wh": 1031.0878901292454
+            }
+          }
+        },
+        "mae": {
+          "all": {
+            "S": 484.36894878292026,
+            "M": 478.7181419405482
+          },
+          "daylight": {
+            "S": 1031.0878901292454,
+            "M": 1025.4907388295558
+          }
+        },
+        "mae_gain": {
+          "all": {
+            "ganancia_mae": 5.65080684237204,
+            "ic": [
+              -8.183056813660517,
+              20.25319490639544
+            ],
+            "replicas_validas": 20000,
+            "familia": 4,
+            "bloque_dias": 7
+          },
+          "daylight": {
+            "ganancia_mae": 5.597151299689726,
+            "ic": [
+              -13.408739034249962,
+              29.800937198020268
+            ],
+            "replicas_validas": 20000,
+            "familia": 1,
+            "bloque_dias": 7
+          }
+        }
+      }
+    },
+    "sampling": {
+      "replicates": 20000,
+      "seed": 731013,
+      "coverage": "95% pointwise"
+    }
+  }
+}

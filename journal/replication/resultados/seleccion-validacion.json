@@ -1,0 +1,400 @@
+{
+  "europlatano": {
+    "modelo_principal": "tabnet",
+    "segunda_arquitectura": "kan",
+    "candidato": "perdida_mae",
+    "criterio": "M supera M del control y persistencia en al menos 3 validaciones",
+    "ventanas_superadas": {
+      "directa_con_origen": 3,
+      "residual": 2,
+      "historia": 3,
+      "perdida_mae": 4,
+      "perdida_huber": 0,
+      "reglas_revisadas": 4
+    },
+    "validacion": {
+      "directa_con_origen": {
+        "2022": {
+          "M": 461.3265017578177,
+          "control_M": 513.8852106495932,
+          "persistencia": 467.5976021096529,
+          "supera_ambos": true
+        },
+        "2023": {
+          "M": 501.009024388706,
+          "control_M": 566.9740984143198,
+          "persistencia": 481.27221147079524,
+          "supera_ambos": false
+        },
+        "2024": {
+          "M": 558.3758230976058,
+          "control_M": 601.6755031787703,
+          "persistencia": 574.9225928048393,
+          "supera_ambos": true
+        },
+        "2025": {
+          "M": 537.811665178976,
+          "control_M": 595.9228836116899,
+          "persistencia": 563.7189345509894,
+          "supera_ambos": true
+        }
+      },
+      "residual": {
+        "2022": {
+          "M": 454.2877942680769,
+          "control_M": 461.3265017578177,
+          "persistencia": 467.5976021096529,
+          "supera_ambos": true
+        },
+        "2023": {
+          "M": 478.7629506025234,
+          "control_M": 501.009024388706,
+          "persistencia": 481.27221147079524,
+          "supera_ambos": true
+        },
+        "2024": {
+          "M": 559.6848721704973,
+          "control_M": 558.3758230976058,
+          "persistencia": 574.9225928048393,
+          "supera_ambos": false
+        },
+        "2025": {
+          "M": 543.4723062627658,
+          "control_M": 537.811665178976,
+          "persistencia": 563.7189345509894,
+          "supera_ambos": false
+        }
+      },
+      "historia": {
+        "2022": {
+          "M": 454.59631274601435,
+          "control_M": 454.2877942680769,
+          "persistencia": 467.5976021096529,
+          "supera_ambos": false
+        },
+        "2023": {
+          "M": 474.92206963644685,
+          "control_M": 478.7629506025234,
+          "persistencia": 481.27221147079524,
+          "supera_ambos": true
+        },
+        "2024": {
+          "M": 547.3798187047441,
+          "control_M": 559.6848721704973,
+          "persistencia": 574.9225928048393,
+          "supera_ambos": true
+        },
+        "2025": {
+          "M": 532.3661179732941,
+          "control_M": 543.4723062627658,
+          "persistencia": 563.7189345509894,
+          "supera_ambos": true
+        }
+      },
+      "perdida_mae": {
+        "2022": {
+          "M": 395.9248457447462,
+          "control_M": 454.59631274601435,
+          "persistencia": 467.5976021096529,
+          "supera_ambos": true
+        },
+        "2023": {
+          "M": 419.3180901505645,
+          "control_M": 474.92206963644685,
+          "persistencia": 481.27221147079524,
+          "supera_ambos": true
+        },
+        "2024": {
+          "M": 487.4710724297611,
+          "control_M": 547.3798187047441,
+          "persistencia": 574.9225928048393,
+          "supera_ambos": true
+        },
+        "2025": {
+          "M": 469.62597874433413,
+          "control_M": 532.3661179732941,
+          "persistencia": 563.7189345509894,
+          "supera_ambos": true
+        }
+      },
+      "perdida_huber": {
+        "2022": {
+          "M": 498.64295085728844,
+          "control_M": 454.59631274601435,
+          "persistencia": 467.5976021096529,
+          "supera_ambos": false
+        },
+        "2023": {
+          "M": 537.366126532804,
+          "control_M": 474.92206963644685,
+          "persistencia": 481.27221147079524,
+          "supera_ambos": false
+        },
+        "2024": {
+          "M": 635.7582260995553,
+          "control_M": 547.3798187047441,
+          "persistencia": 574.9225928048393,
+          "supera_ambos": false
+        },
+        "2025": {
+          "M": 599.6534886740063,
+          "control_M": 532.3661179732941,
+          "persistencia": 563.7189345509894,
+          "supera_ambos": false
+        }
+      },
+      "reglas_revisadas": {
+        "2022": {
+          "M": 432.1405805543347,
+          "control_M": 454.59631274601435,
+          "persistencia": 467.5976021096529,
+          "supera_ambos": true
+        },
+        "2023": {
+          "M": 450.9610337001679,
+          "control_M": 474.92206963644685,
+          "persistencia": 481.27221147079524,
+          "supera_ambos": true
+        },
+        "2024": {
+          "M": 537.5703538307941,
+          "control_M": 547.3798187047441,
+          "persistencia": 574.9225928048393,
+          "supera_ambos": true
+        },
+        "2025": {
+          "M": 515.9502435855604,
+          "control_M": 532.3661179732941,
+          "persistencia": 563.7189345509894,
+          "supera_ambos": true
+        }
+      }
+    }
+  },
+  "energigran": {
+    "modelo_principal": "kan",
+    "segunda_arquitectura": "tabnet",
+    "candidato": "reglas_revisadas",
+    "criterio": "M supera M del control y persistencia en al menos 3 validaciones",
+    "ventanas_superadas": {
+      "directa_con_origen": 3,
+      "residual": 3,
+      "historia": 3,
+      "perdida_mae": 1,
+      "perdida_huber": 1,
+      "historia_meteo": 2,
+      "prevision_meteo": 1,
+      "reglas_revisadas": 3
+    },
+    "validacion": {
+      "directa_con_origen": {
+        "2024-10": {
+          "M": 569.2420547920703,
+          "control_M": 596.1016168481414,
+          "persistencia": 569.9465577889447,
+          "supera_ambos": true
+        },
+        "2024-11": {
+          "M": 544.2433674502034,
+          "control_M": 543.6166426759424,
+          "persistencia": 588.6853618421052,
+          "supera_ambos": false
+        },
+        "2024-12": {
+          "M": 502.21345906219784,
+          "control_M": 504.6305067210345,
+          "persistencia": 548.8749557522124,
+          "supera_ambos": true
+        },
+        "2025-01": {
+          "M": 374.9228758072949,
+          "control_M": 395.6252383475474,
+          "persistencia": 382.03076388888894,
+          "supera_ambos": true
+        }
+      },
+      "residual": {
+        "2024-10": {
+          "M": 496.8412213626354,
+          "control_M": 569.2420547920703,
+          "persistencia": 569.9465577889447,
+          "supera_ambos": true
+        },
+        "2024-11": {
+          "M": 546.0147058328928,
+          "control_M": 544.2433674502034,
+          "persistencia": 588.6853618421052,
+          "supera_ambos": false
+        },
+        "2024-12": {
+          "M": 495.2815953159617,
+          "control_M": 502.21345906219784,
+          "persistencia": 548.8749557522124,
+          "supera_ambos": true
+        },
+        "2025-01": {
+          "M": 361.07540739593,
+          "control_M": 374.9228758072949,
+          "persistencia": 382.03076388888894,
+          "supera_ambos": true
+        }
+      },
+      "historia": {
+        "2024-10": {
+          "M": 512.8530831555423,
+          "control_M": 496.8412213626354,
+          "persistencia": 569.9465577889447,
+          "supera_ambos": false
+        },
+        "2024-11": {
+          "M": 501.9935352443367,
+          "control_M": 546.0147058328928,
+          "persistencia": 588.6853618421052,
+          "supera_ambos": true
+        },
+        "2024-12": {
+          "M": 492.97833230133404,
+          "control_M": 495.2815953159617,
+          "persistencia": 548.8749557522124,
+          "supera_ambos": true
+        },
+        "2025-01": {
+          "M": 360.3562082716477,
+          "control_M": 361.07540739593,
+          "persistencia": 382.03076388888894,
+          "supera_ambos": true
+        }
+      },
+      "perdida_mae": {
+        "2024-10": {
+          "M": 542.6216450127015,
+          "control_M": 512.8530831555423,
+          "persistencia": 569.9465577889447,
+          "supera_ambos": false
+        },
+        "2024-11": {
+          "M": 503.97785945525976,
+          "control_M": 501.9935352443367,
+          "persistencia": 588.6853618421052,
+          "supera_ambos": false
+        },
+        "2024-12": {
+          "M": 499.4534705449738,
+          "control_M": 492.97833230133404,
+          "persistencia": 548.8749557522124,
+          "supera_ambos": false
+        },
+        "2025-01": {
+          "M": 359.3401217752213,
+          "control_M": 360.3562082716477,
+          "persistencia": 382.03076388888894,
+          "supera_ambos": true
+        }
+      },
+      "perdida_huber": {
+        "2024-10": {
+          "M": 534.3652499438961,
+          "control_M": 512.8530831555423,
+          "persistencia": 569.9465577889447,
+          "supera_ambos": false
+        },
+        "2024-11": {
+          "M": 498.1406089565764,
+          "control_M": 501.9935352443367,
+          "persistencia": 588.6853618421052,
+          "supera_ambos": true
+        },
+        "2024-12": {
+          "M": 498.512941274682,
+          "control_M": 492.97833230133404,
+          "persistencia": 548.8749557522124,
+          "supera_ambos": false
+        },
+        "2025-01": {
+          "M": 361.28966741396084,
+          "control_M": 360.3562082716477,
+          "persistencia": 382.03076388888894,
+          "supera_ambos": false
+        }
+      },
+      "historia_meteo": {
+        "2024-10": {
+          "M": 525.1682433780131,
+          "control_M": 512.8530831555423,
+          "persistencia": 569.9465577889447,
+          "supera_ambos": false
+        },
+        "2024-11": {
+          "M": 501.4010376974746,
+          "control_M": 501.9935352443367,
+          "persistencia": 588.6853618421052,
+          "supera_ambos": true
+        },
+        "2024-12": {
+          "M": 496.1361771290809,
+          "control_M": 492.97833230133404,
+          "persistencia": 548.8749557522124,
+          "supera_ambos": false
+        },
+        "2025-01": {
+          "M": 359.1997220778163,
+          "control_M": 360.3562082716477,
+          "persistencia": 382.03076388888894,
+          "supera_ambos": true
+        }
+      },
+      "prevision_meteo": {
+        "2024-10": {
+          "M": 532.7210816687299,
+          "control_M": 525.1682433780131,
+          "persistencia": 569.9465577889447,
+          "supera_ambos": false
+        },
+        "2024-11": {
+          "M": 502.42721884458035,
+          "control_M": 501.4010376974746,
+          "persistencia": 588.6853618421052,
+          "supera_ambos": false
+        },
+        "2024-12": {
+          "M": 486.53337107220506,
+          "control_M": 496.1361771290809,
+          "persistencia": 548.8749557522124,
+          "supera_ambos": true
+        },
+        "2025-01": {
+          "M": 359.4190822862878,
+          "control_M": 359.1997220778163,
+          "persistencia": 382.03076388888894,
+          "supera_ambos": false
+        }
+      },
+      "reglas_revisadas": {
+        "2024-10": {
+          "M": 524.3845165388851,
+          "control_M": 532.7210816687299,
+          "persistencia": 569.9465577889447,
+          "supera_ambos": true
+        },
+        "2024-11": {
+          "M": 498.78325418301176,
+          "control_M": 502.42721884458035,
+          "persistencia": 588.6853618421052,
+          "supera_ambos": true
+        },
+        "2024-12": {
+          "M": 487.15704458682296,
+          "control_M": 486.53337107220506,
+          "persistencia": 548.8749557522124,
+          "supera_ambos": false
+        },
+        "2025-01": {
+          "M": 356.1970126506754,
+          "control_M": 359.4190822862878,
+          "persistencia": 382.03076388888894,
+          "supera_ambos": true
+        }
+      }
+    }
+  }
+}

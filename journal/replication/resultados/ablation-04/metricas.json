@@ -1,0 +1,1528 @@
+{
+  "europlatano": {
+    "mae_r2": {
+      "historia/M": {
+        "MAE": 497.5163183764597,
+        "R2": 0.6011766877382102,
+        "n": 64760
+      },
+      "historia/S": {
+        "MAE": 465.7703647379183,
+        "R2": 0.6178279342156769,
+        "n": 64760
+      },
+      "historia/lineal": {
+        "MAE": 480.21816318597064,
+        "R2": 0.6215512932753278,
+        "n": 64760
+      },
+      "perdida_huber/M": {
+        "MAE": 561.7192865922362,
+        "R2": 0.4992336309851621,
+        "n": 64760
+      },
+      "perdida_huber/S": {
+        "MAE": 443.3389521665139,
+        "R2": 0.6280484663154846,
+        "n": 64760
+      },
+      "perdida_huber/lineal": {
+        "MAE": 480.21816318597064,
+        "R2": 0.6215512932753278,
+        "n": 64760
+      },
+      "perdida_mae/M": {
+        "MAE": 438.78252009184877,
+        "R2": 0.6340758388846592,
+        "n": 64760
+      },
+      "perdida_mae/S": {
+        "MAE": 438.02145349066564,
+        "R2": 0.6306400322517085,
+        "n": 64760
+      },
+      "perdida_mae/lineal": {
+        "MAE": 480.21816318597064,
+        "R2": 0.6215512932753278,
+        "n": 64760
+      },
+      "persistencia/P": {
+        "MAE": 511.02507543912344,
+        "R2": 0.4937666579774158,
+        "n": 64760
+      }
+    },
+    "contrastes": {
+      "perdida_mae: M frente a S": {
+        "ganancia_mae": -0.7610666011831617,
+        "ic": [
+          -5.42874241932471,
+          3.206048565335071
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "perdida_mae: M frente a persistencia": {
+        "ganancia_mae": 72.2425553472747,
+        "ic": [
+          59.0061882785862,
+          85.54584527469981
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "perdida_mae: S frente a persistencia": {
+        "ganancia_mae": 73.00362194845786,
+        "ic": [
+          58.83175551886766,
+          88.04666697418462
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "perdida_mae: M frente a control M": {
+        "ganancia_mae": 58.73379828461102,
+        "ic": [
+          52.67358514018251,
+          65.40697477018392
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "perdida_mae: S frente a control S": {
+        "ganancia_mae": 27.74891124725277,
+        "ic": [
+          18.14755797146913,
+          36.58919793173658
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "perdida_mae: M frente a correccion lineal": {
+        "ganancia_mae": 41.4356430941219,
+        "ic": [
+          31.426838636658395,
+          50.67472893017892
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "perdida_huber: M frente a S": {
+        "ganancia_mae": -118.38033442572241,
+        "ic": [
+          -139.32705484281556,
+          -101.4978572102164
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "perdida_huber: M frente a persistencia": {
+        "ganancia_mae": -50.694211153112825,
+        "ic": [
+          -73.41790435797566,
+          -31.73464065257957
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "perdida_huber: S frente a persistencia": {
+        "ganancia_mae": 67.68612327260958,
+        "ic": [
+          54.5880669801215,
+          81.1247335889426
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "perdida_huber: M frente a control M": {
+        "ganancia_mae": -64.2029682157765,
+        "ic": [
+          -87.5242283153101,
+          -44.8539922567551
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "perdida_huber: S frente a control S": {
+        "ganancia_mae": 22.4314125714045,
+        "ic": [
+          13.135287385568684,
+          30.113705580990366
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "perdida_huber: M frente a correccion lineal": {
+        "ganancia_mae": -81.5011234062656,
+        "ic": [
+          -106.15246866147749,
+          -61.11135779237317
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      }
+    },
+    "reglas": {
+      "historia/M": {
+        "original/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 175855,
+          "tasa": 0.5430975911056207,
+          "media_cambio_absoluto": 34.19544140222323,
+          "fraccion_respuesta_no_nula": 0.5724119827053736,
+          "descensos": 10088,
+          "aumentos": 175259
+        },
+        "original/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 178059,
+          "tasa": 0.5499042618900556,
+          "media_cambio_absoluto": 45.00262722314555,
+          "fraccion_respuesta_no_nula": 0.5735948116121062,
+          "descensos": 10195,
+          "aumentos": 175535
+        },
+        "original/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 33,
+          "tasa": 0.00010207080001855832,
+          "media_cambio_absoluto": 0.06044629108691865,
+          "fraccion_respuesta_no_nula": 0.5677858369032338,
+          "descensos": 91865,
+          "aumentos": 91703
+        },
+        "original/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 70,
+          "tasa": 0.0002164836864079171,
+          "media_cambio_absoluto": 0.0907758359511724,
+          "fraccion_respuesta_no_nula": 0.5679140250502551,
+          "descensos": 91898,
+          "aumentos": 91737
+        },
+        "original/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 4423,
+          "tasa": 0.0786590787835675,
+          "media_cambio_absoluto": 6.097755534615233,
+          "fraccion_respuesta_no_nula": 0.5579050329005869,
+          "descensos": 14426,
+          "aumentos": 16945
+        },
+        "original/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 5377,
+          "tasa": 0.09562511115063134,
+          "media_cambio_absoluto": 8.99392265540379,
+          "fraccion_respuesta_no_nula": 0.5586163969411346,
+          "descensos": 14517,
+          "aumentos": 16894
+        },
+        "revisada/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 187266,
+          "tasa": 0.5783384805435454,
+          "media_cambio_absoluto": 232.68840877737705,
+          "fraccion_respuesta_no_nula": 0.6171371216800494,
+          "descensos": 704,
+          "aumentos": 199125
+        },
+        "revisada/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 194508,
+          "tasa": 0.6007041383570105,
+          "media_cambio_absoluto": 309.4470451164227,
+          "fraccion_respuesta_no_nula": 0.6309975293390983,
+          "descensos": 722,
+          "aumentos": 203595
+        },
+        "revisada/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 33,
+          "tasa": 0.00010207080001855832,
+          "media_cambio_absoluto": 0.06044629108691865,
+          "fraccion_respuesta_no_nula": 0.5677858369032338,
+          "descensos": 91865,
+          "aumentos": 91703
+        },
+        "revisada/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 70,
+          "tasa": 0.0002164836864079171,
+          "media_cambio_absoluto": 0.0907758359511724,
+          "fraccion_respuesta_no_nula": 0.5679140250502551,
+          "descensos": 91898,
+          "aumentos": 91737
+        },
+        "revisada/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 4423,
+          "tasa": 0.0786590787835675,
+          "media_cambio_absoluto": 6.097755534615233,
+          "fraccion_respuesta_no_nula": 0.5579050329005869,
+          "descensos": 14426,
+          "aumentos": 16945
+        },
+        "revisada/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 5377,
+          "tasa": 0.09562511115063134,
+          "media_cambio_absoluto": 8.99392265540379,
+          "fraccion_respuesta_no_nula": 0.5586163969411346,
+          "descensos": 14517,
+          "aumentos": 16894
+        }
+      },
+      "historia/S": {
+        "original/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 270825,
+          "tasa": 0.8363959234095121,
+          "media_cambio_absoluto": 51.326849106345165,
+          "fraccion_respuesta_no_nula": 0.8963218035824583,
+          "descensos": 50298,
+          "aumentos": 239931
+        },
+        "original/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 275922,
+          "tasa": 0.8521371216800494,
+          "media_cambio_absoluto": 67.42355902181814,
+          "fraccion_respuesta_no_nula": 0.8987770228536134,
+          "descensos": 50290,
+          "aumentos": 240734
+        },
+        "original/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 23,
+          "tasa": 7.114025455838914e-05,
+          "media_cambio_absoluto": 0.1296458468108748,
+          "fraccion_respuesta_no_nula": 0.8879695643432672,
+          "descensos": 143693,
+          "aumentos": 143392
+        },
+        "original/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 79,
+          "tasa": 0.0002443173032317922,
+          "media_cambio_absoluto": 0.1959034807949951,
+          "fraccion_respuesta_no_nula": 0.8879789701561775,
+          "descensos": 143422,
+          "aumentos": 143706
+        },
+        "original/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 7249,
+          "tasa": 0.12891694824826605,
+          "media_cambio_absoluto": 10.129843777035823,
+          "fraccion_respuesta_no_nula": 0.8819313533700871,
+          "descensos": 22568,
+          "aumentos": 27023
+        },
+        "original/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 8916,
+          "tasa": 0.15856304463809354,
+          "media_cambio_absoluto": 14.835145010902004,
+          "fraccion_respuesta_no_nula": 0.8836919793704429,
+          "descensos": 22661,
+          "aumentos": 27029
+        },
+        "revisada/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 238812,
+          "tasa": 0.7375293390982087,
+          "media_cambio_absoluto": 231.4069504174155,
+          "fraccion_respuesta_no_nula": 0.9134928968499073,
+          "descensos": 4784,
+          "aumentos": 291005
+        },
+        "revisada/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 253880,
+          "tasa": 0.7840642371834465,
+          "media_cambio_absoluto": 306.8281713262296,
+          "fraccion_respuesta_no_nula": 0.9193298332303891,
+          "descensos": 4879,
+          "aumentos": 292800
+        },
+        "revisada/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 23,
+          "tasa": 7.114025455838914e-05,
+          "media_cambio_absoluto": 0.1296458468108748,
+          "fraccion_respuesta_no_nula": 0.8879695643432672,
+          "descensos": 143693,
+          "aumentos": 143392
+        },
+        "revisada/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 79,
+          "tasa": 0.0002443173032317922,
+          "media_cambio_absoluto": 0.1959034807949951,
+          "fraccion_respuesta_no_nula": 0.8879789701561775,
+          "descensos": 143422,
+          "aumentos": 143706
+        },
+        "revisada/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 7249,
+          "tasa": 0.12891694824826605,
+          "media_cambio_absoluto": 10.129843777035823,
+          "fraccion_respuesta_no_nula": 0.8819313533700871,
+          "descensos": 22568,
+          "aumentos": 27023
+        },
+        "revisada/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 8916,
+          "tasa": 0.15856304463809354,
+          "media_cambio_absoluto": 14.835145010902004,
+          "fraccion_respuesta_no_nula": 0.8836919793704429,
+          "descensos": 22661,
+          "aumentos": 27029
+        }
+      },
+      "perdida_huber/M": {
+        "original/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 152829,
+          "tasa": 0.4719857936998147,
+          "media_cambio_absoluto": 6.401346865801717,
+          "fraccion_respuesta_no_nula": 0.4979122915379864,
+          "descensos": 27806,
+          "aumentos": 133418
+        },
+        "original/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 154849,
+          "tasa": 0.47822421247683755,
+          "media_cambio_absoluto": 8.46543190803067,
+          "fraccion_respuesta_no_nula": 0.4991136504014824,
+          "descensos": 27863,
+          "aumentos": 133750
+        },
+        "original/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 0.043119254126062614,
+          "fraccion_respuesta_no_nula": 0.4940257651443683,
+          "descensos": 80087,
+          "aumentos": 79634
+        },
+        "original/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 0.06474521006899767,
+          "fraccion_respuesta_no_nula": 0.4939662903974022,
+          "descensos": 80222,
+          "aumentos": 79502
+        },
+        "original/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 3215,
+          "tasa": 0.05717588475902543,
+          "media_cambio_absoluto": 8.03747597526058,
+          "fraccion_respuesta_no_nula": 0.4928685754935088,
+          "descensos": 12191,
+          "aumentos": 15523
+        },
+        "original/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 4035,
+          "tasa": 0.07175884759025432,
+          "media_cambio_absoluto": 12.056142280396209,
+          "fraccion_respuesta_no_nula": 0.4948603948070425,
+          "descensos": 12226,
+          "aumentos": 15600
+        },
+        "revisada/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 167182,
+          "tasa": 0.5163125386040766,
+          "media_cambio_absoluto": 226.721184770273,
+          "fraccion_respuesta_no_nula": 0.547106238418777,
+          "descensos": 446,
+          "aumentos": 176707
+        },
+        "revisada/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 173965,
+          "tasa": 0.537260654725139,
+          "media_cambio_absoluto": 302.3314131233712,
+          "fraccion_respuesta_no_nula": 0.5617356392835083,
+          "descensos": 438,
+          "aumentos": 181452
+        },
+        "revisada/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 0.043119254126062614,
+          "fraccion_respuesta_no_nula": 0.4940257651443683,
+          "descensos": 80087,
+          "aumentos": 79634
+        },
+        "revisada/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 0.06474521006899767,
+          "fraccion_respuesta_no_nula": 0.4939662903974022,
+          "descensos": 80222,
+          "aumentos": 79502
+        },
+        "revisada/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 3215,
+          "tasa": 0.05717588475902543,
+          "media_cambio_absoluto": 8.03747597526058,
+          "fraccion_respuesta_no_nula": 0.4928685754935088,
+          "descensos": 12191,
+          "aumentos": 15523
+        },
+        "revisada/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 4035,
+          "tasa": 0.07175884759025432,
+          "media_cambio_absoluto": 12.056142280396209,
+          "fraccion_respuesta_no_nula": 0.4948603948070425,
+          "descensos": 12226,
+          "aumentos": 15600
+        }
+      },
+      "perdida_huber/S": {
+        "original/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 291534,
+          "tasa": 0.9003520691785053,
+          "media_cambio_absoluto": 50.51633433883924,
+          "fraccion_respuesta_no_nula": 0.9611704756022236,
+          "descensos": 46685,
+          "aumentos": 264542
+        },
+        "original/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 297378,
+          "tasa": 0.9184002470660901,
+          "media_cambio_absoluto": 65.74435599578925,
+          "fraccion_respuesta_no_nula": 0.9622915379864113,
+          "descensos": 46729,
+          "aumentos": 264861
+        },
+        "original/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 28,
+          "tasa": 8.660552728847374e-05,
+          "media_cambio_absoluto": 0.09887996346760494,
+          "fraccion_respuesta_no_nula": 0.95650546697391,
+          "descensos": 154776,
+          "aumentos": 154467
+        },
+        "original/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 98,
+          "tasa": 0.00030307716097108397,
+          "media_cambio_absoluto": 0.14951796123659167,
+          "fraccion_respuesta_no_nula": 0.9565486315138395,
+          "descensos": 155193,
+          "aumentos": 154107
+        },
+        "original/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 5564,
+          "tasa": 0.09895073804019207,
+          "media_cambio_absoluto": 6.449557105074781,
+          "fraccion_respuesta_no_nula": 0.9543304285968345,
+          "descensos": 26174,
+          "aumentos": 27488
+        },
+        "original/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 7191,
+          "tasa": 0.12788547038947182,
+          "media_cambio_absoluto": 9.456017632448047,
+          "fraccion_respuesta_no_nula": 0.9549350880313,
+          "descensos": 26153,
+          "aumentos": 27543
+        },
+        "revisada/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 222462,
+          "tasa": 0.6870352069178505,
+          "media_cambio_absoluto": 217.85676398090587,
+          "fraccion_respuesta_no_nula": 0.9762785670166769,
+          "descensos": 3625,
+          "aumentos": 312494
+        },
+        "revisada/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 242566,
+          "tasa": 0.7491229153798641,
+          "media_cambio_absoluto": 287.9942921606534,
+          "fraccion_respuesta_no_nula": 0.978539221741816,
+          "descensos": 3560,
+          "aumentos": 313291
+        },
+        "revisada/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 28,
+          "tasa": 8.660552728847374e-05,
+          "media_cambio_absoluto": 0.09887996346760494,
+          "fraccion_respuesta_no_nula": 0.95650546697391,
+          "descensos": 154776,
+          "aumentos": 154467
+        },
+        "revisada/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 98,
+          "tasa": 0.00030307716097108397,
+          "media_cambio_absoluto": 0.14951796123659167,
+          "fraccion_respuesta_no_nula": 0.9565486315138395,
+          "descensos": 155193,
+          "aumentos": 154107
+        },
+        "revisada/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 5564,
+          "tasa": 0.09895073804019207,
+          "media_cambio_absoluto": 6.449557105074781,
+          "fraccion_respuesta_no_nula": 0.9543304285968345,
+          "descensos": 26174,
+          "aumentos": 27488
+        },
+        "revisada/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 7191,
+          "tasa": 0.12788547038947182,
+          "media_cambio_absoluto": 9.456017632448047,
+          "fraccion_respuesta_no_nula": 0.9549350880313,
+          "descensos": 26153,
+          "aumentos": 27543
+        }
+      },
+      "perdida_mae/M": {
+        "original/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 279637,
+          "tasa": 0.8636102532427424,
+          "media_cambio_absoluto": 57.32210080709252,
+          "fraccion_respuesta_no_nula": 0.9681747992588017,
+          "descensos": 7161,
+          "aumentos": 306334
+        },
+        "original/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 287223,
+          "tasa": 0.8870382952439778,
+          "media_cambio_absoluto": 74.90418640967476,
+          "fraccion_respuesta_no_nula": 0.9692279184681902,
+          "descensos": 6886,
+          "aumentos": 306950
+        },
+        "original/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 7,
+          "tasa": 2.1651381822118434e-05,
+          "media_cambio_absoluto": 0.06388282906573185,
+          "fraccion_respuesta_no_nula": 0.9637401215570437,
+          "descensos": 155561,
+          "aumentos": 156021
+        },
+        "original/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 49,
+          "tasa": 0.00015153858048554198,
+          "media_cambio_absoluto": 0.0963730620621111,
+          "fraccion_respuesta_no_nula": 0.9639430957167157,
+          "descensos": 155635,
+          "aumentos": 156056
+        },
+        "original/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 3586,
+          "tasa": 0.06377378623510581,
+          "media_cambio_absoluto": 5.030138454524358,
+          "fraccion_respuesta_no_nula": 0.9643784456695714,
+          "descensos": 23076,
+          "aumentos": 31151
+        },
+        "original/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 4687,
+          "tasa": 0.08335408145118264,
+          "media_cambio_absoluto": 7.386253594465852,
+          "fraccion_respuesta_no_nula": 0.9646985594878179,
+          "descensos": 23105,
+          "aumentos": 31140
+        },
+        "revisada/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 206201,
+          "tasa": 0.6368159357628166,
+          "media_cambio_absoluto": 221.7896981896084,
+          "fraccion_respuesta_no_nula": 0.9761210623841877,
+          "descensos": 607,
+          "aumentos": 315461
+        },
+        "revisada/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 229922,
+          "tasa": 0.7100741198270537,
+          "media_cambio_absoluto": 293.4334861410524,
+          "fraccion_respuesta_no_nula": 0.9789468807906115,
+          "descensos": 612,
+          "aumentos": 316371
+        },
+        "revisada/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 7,
+          "tasa": 2.1651381822118434e-05,
+          "media_cambio_absoluto": 0.06388282906573185,
+          "fraccion_respuesta_no_nula": 0.9637401215570437,
+          "descensos": 155561,
+          "aumentos": 156021
+        },
+        "revisada/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 49,
+          "tasa": 0.00015153858048554198,
+          "media_cambio_absoluto": 0.0963730620621111,
+          "fraccion_respuesta_no_nula": 0.9639430957167157,
+          "descensos": 155635,
+          "aumentos": 156056
+        },
+        "revisada/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 3586,
+          "tasa": 0.06377378623510581,
+          "media_cambio_absoluto": 5.030138454524358,
+          "fraccion_respuesta_no_nula": 0.9643784456695714,
+          "descensos": 23076,
+          "aumentos": 31151
+        },
+        "revisada/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 4687,
+          "tasa": 0.08335408145118264,
+          "media_cambio_absoluto": 7.386253594465852,
+          "fraccion_respuesta_no_nula": 0.9646985594878179,
+          "descensos": 23105,
+          "aumentos": 31140
+        }
+      },
+      "perdida_mae/S": {
+        "original/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 300214,
+          "tasa": 0.9271587399629401,
+          "media_cambio_absoluto": 48.91224590466052,
+          "fraccion_respuesta_no_nula": 0.987171093267449,
+          "descensos": 41395,
+          "aumentos": 278251
+        },
+        "original/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 306823,
+          "tasa": 0.9475694873378628,
+          "media_cambio_absoluto": 63.65875616477051,
+          "fraccion_respuesta_no_nula": 0.987584928968499,
+          "descensos": 41330,
+          "aumentos": 278450
+        },
+        "original/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 5,
+          "tasa": 1.5465272730084595e-05,
+          "media_cambio_absoluto": 0.07401744511936248,
+          "fraccion_respuesta_no_nula": 0.9850729187609224,
+          "descensos": 159514,
+          "aumentos": 158965
+        },
+        "original/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 22,
+          "tasa": 6.80377300139168e-05,
+          "media_cambio_absoluto": 0.11187229470188229,
+          "fraccion_respuesta_no_nula": 0.9851492191124169,
+          "descensos": 159067,
+          "aumentos": 159481
+        },
+        "original/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 4274,
+          "tasa": 0.07600924773252712,
+          "media_cambio_absoluto": 5.4735792276524835,
+          "fraccion_respuesta_no_nula": 0.9844211275120043,
+          "descensos": 26082,
+          "aumentos": 29272
+        },
+        "original/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 5518,
+          "tasa": 0.09813266939356216,
+          "media_cambio_absoluto": 8.012436461429301,
+          "fraccion_respuesta_no_nula": 0.9849190823403877,
+          "descensos": 26052,
+          "aumentos": 29330
+        },
+        "revisada/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 206290,
+          "tasa": 0.6370907967881408,
+          "media_cambio_absoluto": 213.3774721676674,
+          "fraccion_respuesta_no_nula": 0.9945058678196418,
+          "descensos": 2499,
+          "aumentos": 319522
+        },
+        "revisada/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 227389,
+          "tasa": 0.7022513897467573,
+          "media_cambio_absoluto": 281.9243962964436,
+          "fraccion_respuesta_no_nula": 0.9952161828289068,
+          "descensos": 2442,
+          "aumentos": 319809
+        },
+        "revisada/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 5,
+          "tasa": 1.5465272730084595e-05,
+          "media_cambio_absoluto": 0.07401744511936248,
+          "fraccion_respuesta_no_nula": 0.9850729187609224,
+          "descensos": 159514,
+          "aumentos": 158965
+        },
+        "revisada/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 22,
+          "tasa": 6.80377300139168e-05,
+          "media_cambio_absoluto": 0.11187229470188229,
+          "fraccion_respuesta_no_nula": 0.9851492191124169,
+          "descensos": 159067,
+          "aumentos": 159481
+        },
+        "revisada/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 4274,
+          "tasa": 0.07600924773252712,
+          "media_cambio_absoluto": 5.4735792276524835,
+          "fraccion_respuesta_no_nula": 0.9844211275120043,
+          "descensos": 26082,
+          "aumentos": 29272
+        },
+        "revisada/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 5518,
+          "tasa": 0.09813266939356216,
+          "media_cambio_absoluto": 8.012436461429301,
+          "fraccion_respuesta_no_nula": 0.9849190823403877,
+          "descensos": 26052,
+          "aumentos": 29330
+        }
+      }
+    }
+  },
+  "energigran": {
+    "mae_r2": {
+      "historia/M": {
+        "MAE": 445.67815478275446,
+        "R2": 0.7942204197601958,
+        "n": 2617
+      },
+      "historia/S": {
+        "MAE": 443.5594182494151,
+        "R2": 0.7971657493829725,
+        "n": 2617
+      },
+      "historia/lineal": {
+        "MAE": 492.65829978397704,
+        "R2": 0.7925407591092096,
+        "n": 2617
+      },
+      "perdida_huber/M": {
+        "MAE": 451.1165452612918,
+        "R2": 0.7803562502760704,
+        "n": 2617
+      },
+      "perdida_huber/S": {
+        "MAE": 450.3956282570151,
+        "R2": 0.784529772356994,
+        "n": 2617
+      },
+      "perdida_huber/lineal": {
+        "MAE": 492.65829978397704,
+        "R2": 0.7925407591092096,
+        "n": 2617
+      },
+      "perdida_mae/M": {
+        "MAE": 451.3084699151234,
+        "R2": 0.7783679355208543,
+        "n": 2617
+      },
+      "perdida_mae/S": {
+        "MAE": 450.44397631764986,
+        "R2": 0.779923142539281,
+        "n": 2617
+      },
+      "perdida_mae/lineal": {
+        "MAE": 492.65829978397704,
+        "R2": 0.7925407591092096,
+        "n": 2617
+      },
+      "persistencia/P": {
+        "MAE": 487.8573786778755,
+        "R2": 0.7186409042195177,
+        "n": 2617
+      }
+    },
+    "contrastes": {
+      "perdida_mae: M frente a S": {
+        "ganancia_mae": -0.8644935974734635,
+        "ic": [
+          -6.406611282268855,
+          4.2516736999411675
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_mae: M frente a persistencia": {
+        "ganancia_mae": 36.54890876275208,
+        "ic": [
+          -3.809448537225354,
+          79.21522133031016
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_mae: S frente a persistencia": {
+        "ganancia_mae": 37.413402360225554,
+        "ic": [
+          -2.7928759494173803,
+          81.27182367038722
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_mae: M frente a control M": {
+        "ganancia_mae": -5.630315132368898,
+        "ic": [
+          -25.88686452477089,
+          16.949778995780616
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_mae: S frente a control S": {
+        "ganancia_mae": -6.884558068234736,
+        "ic": [
+          -24.881980201271066,
+          11.315554651986217
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_mae: M frente a correccion lineal": {
+        "ganancia_mae": 41.34982986885371,
+        "ic": [
+          11.580746270044896,
+          68.44789962043367
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_huber: M frente a S": {
+        "ganancia_mae": -0.7209170042766431,
+        "ic": [
+          -12.143033033142245,
+          10.086637834811508
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_huber: M frente a persistencia": {
+        "ganancia_mae": 36.74083341658362,
+        "ic": [
+          -5.6008848313672495,
+          82.5063155176686
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_huber: S frente a persistencia": {
+        "ganancia_mae": 37.46175042086026,
+        "ic": [
+          -6.8680236574101245,
+          84.82545386257844
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_huber: M frente a control M": {
+        "ganancia_mae": -5.4383904785373485,
+        "ic": [
+          -25.223556574627956,
+          15.375984435450242
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_huber: S frente a control S": {
+        "ganancia_mae": -6.836210007600008,
+        "ic": [
+          -21.46752723740167,
+          8.975287608784308
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_huber: M frente a correccion lineal": {
+        "ganancia_mae": 41.541754522685274,
+        "ic": [
+          13.437469081777408,
+          67.02993613272301
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      }
+    },
+    "reglas": {
+      "historia/M": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 5.399981461450824,
+          "fraccion_respuesta_no_nula": 0.4941086457536343,
+          "descensos": 591,
+          "aumentos": 5867
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 7.888115654041967,
+          "fraccion_respuesta_no_nula": 0.4941086457536343,
+          "descensos": 564,
+          "aumentos": 5894
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 37.40100827810594,
+          "fraccion_respuesta_no_nula": 0.4950706916316393,
+          "descensos": 6472,
+          "aumentos": 6
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 55.989714644788066,
+          "fraccion_respuesta_no_nula": 0.4950706916316393,
+          "descensos": 6472,
+          "aumentos": 6
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 11207,
+          "tasa": 0.947737843551797,
+          "media_cambio_absoluto": 4.8838594339827655,
+          "fraccion_respuesta_no_nula": 0.45133192389006344,
+          "descensos": 1428,
+          "aumentos": 3909
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 11678,
+          "tasa": 0.9875687103594081,
+          "media_cambio_absoluto": 3.11117615475202,
+          "fraccion_respuesta_no_nula": 0.44684989429175476,
+          "descensos": 1377,
+          "aumentos": 3907
+        }
+      },
+      "historia/S": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 3846,
+          "tasa": 0.29426166794185155,
+          "media_cambio_absoluto": 31.387022749574918,
+          "fraccion_respuesta_no_nula": 0.506044376434583,
+          "descensos": 6576,
+          "aumentos": 38
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 4184,
+          "tasa": 0.3201224177505738,
+          "media_cambio_absoluto": 45.88579138799128,
+          "fraccion_respuesta_no_nula": 0.506044376434583,
+          "descensos": 6577,
+          "aumentos": 37
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 182,
+          "tasa": 0.013909056171188384,
+          "media_cambio_absoluto": 20.16045496136148,
+          "fraccion_respuesta_no_nula": 0.5059228123805884,
+          "descensos": 5848,
+          "aumentos": 772
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 251,
+          "tasa": 0.019182269774551012,
+          "media_cambio_absoluto": 30.277416314432283,
+          "fraccion_respuesta_no_nula": 0.5063049293083683,
+          "descensos": 5876,
+          "aumentos": 749
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 11825,
+          "tasa": 1.0,
+          "media_cambio_absoluto": 41.52734917254845,
+          "fraccion_respuesta_no_nula": 0.45276955602537,
+          "descensos": 5354,
+          "aumentos": 0
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 11825,
+          "tasa": 1.0,
+          "media_cambio_absoluto": 27.63855624366434,
+          "fraccion_respuesta_no_nula": 0.45217758985200845,
+          "descensos": 5347,
+          "aumentos": 0
+        }
+      },
+      "perdida_huber/M": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 2.404340652286791,
+          "fraccion_respuesta_no_nula": 0.5496557000765111,
+          "descensos": 37,
+          "aumentos": 7147
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 3.5853879321894175,
+          "fraccion_respuesta_no_nula": 0.5498087222647284,
+          "descensos": 36,
+          "aumentos": 7150
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 23.282904640027123,
+          "fraccion_respuesta_no_nula": 0.5491020252197172,
+          "descensos": 7185,
+          "aumentos": 0
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 35.04471149935638,
+          "fraccion_respuesta_no_nula": 0.5491020252197172,
+          "descensos": 7185,
+          "aumentos": 0
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 11644,
+          "tasa": 0.9846934460887949,
+          "media_cambio_absoluto": 4.503389991116335,
+          "fraccion_respuesta_no_nula": 0.5427484143763214,
+          "descensos": 294,
+          "aumentos": 6124
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 11819,
+          "tasa": 0.9994926004228329,
+          "media_cambio_absoluto": 2.8044919372664974,
+          "fraccion_respuesta_no_nula": 0.5244820295983087,
+          "descensos": 287,
+          "aumentos": 5915
+        }
+      },
+      "perdida_huber/S": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 3717,
+          "tasa": 0.28439173680183627,
+          "media_cambio_absoluto": 24.410468975484736,
+          "fraccion_respuesta_no_nula": 0.6351185921958684,
+          "descensos": 8301,
+          "aumentos": 0
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 4110,
+          "tasa": 0.31446059678653404,
+          "media_cambio_absoluto": 35.350635953313585,
+          "fraccion_respuesta_no_nula": 0.6351185921958684,
+          "descensos": 8301,
+          "aumentos": 0
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 232,
+          "tasa": 0.01773022544898739,
+          "media_cambio_absoluto": 12.844525836090924,
+          "fraccion_respuesta_no_nula": 0.6418035918991212,
+          "descensos": 6157,
+          "aumentos": 2241
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 416,
+          "tasa": 0.031792128391287734,
+          "media_cambio_absoluto": 19.304248998597647,
+          "fraccion_respuesta_no_nula": 0.6463889950324799,
+          "descensos": 6217,
+          "aumentos": 2241
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 11825,
+          "tasa": 1.0,
+          "media_cambio_absoluto": 29.967834358814436,
+          "fraccion_respuesta_no_nula": 0.5954334038054968,
+          "descensos": 7041,
+          "aumentos": 0
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 11825,
+          "tasa": 1.0,
+          "media_cambio_absoluto": 20.64656987203328,
+          "fraccion_respuesta_no_nula": 0.5938266384778013,
+          "descensos": 7022,
+          "aumentos": 0
+        }
+      },
+      "perdida_mae/M": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 613,
+          "tasa": 0.046901300688599844,
+          "media_cambio_absoluto": 4.022473002569775,
+          "fraccion_respuesta_no_nula": 0.6985462892119357,
+          "descensos": 6386,
+          "aumentos": 2744
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 1010,
+          "tasa": 0.0772762050497322,
+          "media_cambio_absoluto": 5.523626140106132,
+          "fraccion_respuesta_no_nula": 0.6984697781178271,
+          "descensos": 6358,
+          "aumentos": 2771
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 18.23366169292694,
+          "fraccion_respuesta_no_nula": 0.7023309132594574,
+          "descensos": 8750,
+          "aumentos": 440
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 27.374629802129107,
+          "fraccion_respuesta_no_nula": 0.7023309132594574,
+          "descensos": 8830,
+          "aumentos": 360
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 11824,
+          "tasa": 0.9999154334038055,
+          "media_cambio_absoluto": 4.311188354799513,
+          "fraccion_respuesta_no_nula": 0.7164482029598309,
+          "descensos": 5056,
+          "aumentos": 3416
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 11825,
+          "tasa": 1.0,
+          "media_cambio_absoluto": 2.789012945265281,
+          "fraccion_respuesta_no_nula": 0.7013953488372093,
+          "descensos": 4985,
+          "aumentos": 3309
+        }
+      },
+      "perdida_mae/S": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 3545,
+          "tasa": 0.2712318286151492,
+          "media_cambio_absoluto": 24.03633070412155,
+          "fraccion_respuesta_no_nula": 0.7206579954093344,
+          "descensos": 9417,
+          "aumentos": 2
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 3908,
+          "tasa": 0.2990053557765876,
+          "media_cambio_absoluto": 34.64408856106309,
+          "fraccion_respuesta_no_nula": 0.7206579954093344,
+          "descensos": 9417,
+          "aumentos": 2
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 8,
+          "tasa": 0.000611387084447841,
+          "media_cambio_absoluto": 11.510740362746338,
+          "fraccion_respuesta_no_nula": 0.7368742835307605,
+          "descensos": 5784,
+          "aumentos": 3858
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 80,
+          "tasa": 0.00611387084447841,
+          "media_cambio_absoluto": 17.297567777117795,
+          "fraccion_respuesta_no_nula": 0.7449751623996943,
+          "descensos": 5890,
+          "aumentos": 3858
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 11825,
+          "tasa": 1.0,
+          "media_cambio_absoluto": 18.841418491338008,
+          "fraccion_respuesta_no_nula": 0.6899788583509514,
+          "descensos": 8159,
+          "aumentos": 0
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 11825,
+          "tasa": 1.0,
+          "media_cambio_absoluto": 13.081373257255544,
+          "fraccion_respuesta_no_nula": 0.6872727272727273,
+          "descensos": 8127,
+          "aumentos": 0
+        }
+      }
+    },
+    "diurno": {
+      "historia/M": {
+        "MAE": 967.4242278703103,
+        "R2": 0.5986048205783521,
+        "n": 1167
+      },
+      "historia/S": {
+        "MAE": 958.6164492184416,
+        "R2": 0.6047224105751309,
+        "n": 1167
+      },
+      "historia/lineal": {
+        "MAE": 1013.0043114544003,
+        "R2": 0.5997861422033615,
+        "n": 1167
+      },
+      "perdida_huber/M": {
+        "MAE": 986.5627799836624,
+        "R2": 0.5708659021950784,
+        "n": 1167
+      },
+      "perdida_huber/S": {
+        "MAE": 979.2324638684412,
+        "R2": 0.5791930190241785,
+        "n": 1167
+      },
+      "perdida_huber/lineal": {
+        "MAE": 1013.0043114544003,
+        "R2": 0.5997861422033615,
+        "n": 1167
+      },
+      "perdida_mae/M": {
+        "MAE": 988.7630313683931,
+        "R2": 0.5669203651735764,
+        "n": 1167
+      },
+      "perdida_mae/S": {
+        "MAE": 985.575126724061,
+        "R2": 0.5699728984451642,
+        "n": 1167
+      },
+      "perdida_mae/lineal": {
+        "MAE": 1013.0043114544003,
+        "R2": 0.5997861422033615,
+        "n": 1167
+      },
+      "persistencia/P": {
+        "MAE": 1079.6437789203083,
+        "R2": 0.44977770330519073,
+        "n": 1167
+      }
+    },
+    "contrastes_diurnos": {
+      "perdida_mae: M frente a S": {
+        "ganancia_mae": -3.1879046443320966,
+        "ic": [
+          -15.390683815954803,
+          7.816663263334133
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_mae: M frente a persistencia": {
+        "ganancia_mae": 90.88074755191542,
+        "ic": [
+          2.289987771125664,
+          184.9184735208553
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_mae: S frente a persistencia": {
+        "ganancia_mae": 94.0686521962475,
+        "ic": [
+          5.409103098316606,
+          191.3312053703387
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_mae: M frente a control M": {
+        "ganancia_mae": -21.338803498082832,
+        "ic": [
+          -64.78452242359529,
+          26.291984363421882
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_mae: S frente a control S": {
+        "ganancia_mae": -26.95867750561931,
+        "ic": [
+          -67.03042617871591,
+          14.037929213878673
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_mae: M frente a correccion lineal": {
+        "ganancia_mae": 24.241280086007247,
+        "ic": [
+          -35.426178690234984,
+          76.88374970866553
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_huber: M frente a S": {
+        "ganancia_mae": -7.330316115220994,
+        "ic": [
+          -32.495778928865064,
+          12.376283399287363
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_huber: M frente a persistencia": {
+        "ganancia_mae": 93.08099893664627,
+        "ic": [
+          -0.09622111057415714,
+          193.8596434720771
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_huber: S frente a persistencia": {
+        "ganancia_mae": 100.41131505186726,
+        "ic": [
+          1.8389853095328565,
+          204.2128868064335
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_huber: M frente a control M": {
+        "ganancia_mae": -19.13855211335199,
+        "ic": [
+          -62.32356429746592,
+          27.687041540171936
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_huber: S frente a control S": {
+        "ganancia_mae": -20.61601464999957,
+        "ic": [
+          -52.798128945275884,
+          14.689647179637337
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "perdida_huber: M frente a correccion lineal": {
+        "ganancia_mae": 26.44153147073809,
+        "ic": [
+          -31.128574465411944,
+          78.76087774616448
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      }
+    }
+  }
+}

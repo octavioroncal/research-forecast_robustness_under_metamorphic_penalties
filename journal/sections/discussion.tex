@@ -1,0 +1,31 @@
+\section{Discussion}
+
+\subsection{Conformity and forecast accuracy}
+
+At Infecar, the flat control shows why a zero failure count gives limited information. The penalised KAN moved in the expected direction more often while changing its forecast by fewer Wh. TabNet also reduced the frequency of decreases, and its median response remained negative. The paired daylight MAE intervals admit increases and decreases for both architectures. An equivalence claim would require a margin in Wh defined for the intended application.
+
+At Europlátano, changing the area perturbation on fixed models largely removed the historical reductions in failures. Under area only, much of the KAN reduction occurred at the zero floor and accompanied an increase in MAE. The architecture and its prescribed penalty coefficient change together in the KAN repeat. The reductions on the later TabNet reserve describe the selected pair and dates. The linked transformation changes both the area input and the residual anchor, so the linked check alone does not establish how much the learned correction contributes.
+
+An operator could use the Infecar check to flag a scenario comparison for review when more forecast station radiation yields less predicted energy. The validation-based tolerance sets a counting threshold. Evaluating operational utility would require a defined decision and a generation difference in Wh large enough to alter it. The perturbation changes the station forecast while holding the other inputs fixed. Validating the physical magnitude of the response would require module-plane irradiance and evidence on the operating conditions of the plant. A complete digital twin would require credibility assessment for its intended decisions \cite{shao2023}.
+
+\subsection{Scope and limitations}
+
+Both comparisons assume that origin observations are available at issue. The archives lack measurement-to-availability delays. The historical periods were examined during development, and the reuse of some test observations in later validation windows limits independent assessment of the selected configurations. The Europlátano reserve adds later forecast scores to that case. Infecar covers four months at one installation. The intervals reflect sampling variation within these observed periods, conditional on the selected configurations.
+
+Europlátano forecasts a mean for each profile-day with records at both ends of the horizon. A packing planner needs total volume, which would require validating how the profile-day forecasts aggregate and measuring the costs of excess or insufficient capacity.
+
+\section{Conclusions}
+
+At Infecar, increasing the station radiation forecast for the target hour produced fewer daylight decreases after penalty training even at zero tolerance. For KAN, responses were positive more often and the mean absolute changes fell to 8.6 and 12.5~Wh for the 20\% and 30\% perturbations. The paired daylight MAE intervals included zero for both architectures. At Europlátano, linking area and production changes largely removed the historical reductions on the same models. The linked test gave a 2.24-percentage-point reduction for TabNet on the later reserve, with an uncertain MAE difference. These comparisons show why a failure count for a scenario check should be read alongside the perturbation definition, the sign and magnitude of the response, and the error on observed outcomes.
+
+\section*{Data and code availability}
+
+The replication materials contain the experiment and reanalysis code, aggregate results and instructions for rebuilding the manuscript tables \cite{replicationmaterials}. The version used for Europlátano is documented in the replication materials. Its public repository identifier is pending \cite{europlatanodata}. Requests for access to the restricted Infecar dataset can be made through its Zenodo record \cite{energigrandata}.
+
+\section*{Funding}
+
+This research received no external funding.
+
+\section*{Declaration of generative AI and AI-assisted technologies in manuscript preparation}
+
+OpenAI Codex was used to revise the wording and organisation of the manuscript and to prepare the LaTeX files. The authors take responsibility for the content of this manuscript.

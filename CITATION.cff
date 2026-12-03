@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these reproduction materials, please cite this repository."
+type: software
+version: "1.0.0"
+date-released: "2026-12-03"
+url: "https://github.com/octavioroncal/research-forecast_robustness_under_metamorphic_penalties/tree/v1.0.0"
+repository-code: "https://github.com/octavioroncal/research-forecast_robustness_under_metamorphic_penalties"
+title: "Replication materials for Forecast robustness under metamorphic penalties. Evidence from banana production and photovoltaic generation"
+authors:
+  - given-names: "Octavio"
+    family-names: "Roncal Andrés"
+  - given-names: "José J."
+    family-names: "Hernández-Cabrera"
+  - given-names: "José"
+    family-names: "Évora-Gómez"
+  - given-names: "José H."
+    family-names: "Gálvez"
+  - given-names: "Mario"
+    family-names: "Caballero"
+  - given-names: "Ana María"
+    family-names: "Plácido"
+abstract: "Code, analysis outputs and reproduction materials for the Europlátano and Infecar forecasting studies."

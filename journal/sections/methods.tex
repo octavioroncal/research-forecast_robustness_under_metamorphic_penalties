@@ -1,0 +1,72 @@
+\section{Method}
+\label{sec:methods}
+
+\subsection{Forecast tasks and chronological windows}
+
+The forecast origin is the close of the recorded hour at Infecar and the close of the recorded day at Europlátano. We assume the observations for that period are available at issue. Table~\ref{tab:forecast-design} defines the horizons and test windows by target date. At each partition boundary, we exclude earlier target observations that would be unavailable at the first forecast origin in the following partition \cite{roberts}.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Forecast tasks and historical test windows. Each window uses the preceding year or month for validation and earlier observations for training.}
+\label{tab:forecast-design}
+\begin{tabular}{@{}lll@{}}
+\toprule
+ & Infecar & Europlátano \\
+\midrule
+Target & Hourly generation (Wh) & Profile-day production (kg) \\
+Horizon & 24 hours & 28 days \\
+Test windows & Oct.~2024--Jan.~2025, four months & 2022--2025, four years \\
+Boundary purge & 24 hours & 28 days \\
+Test forecasts & 2,617 hours & 64,760 profile-days \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At Infecar, the photovoltaic plant has an installed capacity of 179~kW. The target is energy generated during the hour 24 hours after issue. Generation, grid exchange and consumption are recorded in Wh. We retain exact timestamp pairs with complete base inputs and an observed target. The base inputs are station radiation, ambient and cell temperatures, grid exchange, consumption, and the sine and cosine of UTC hour and annual phase. The station radiation field (\texttt{Infecar.radiation}) is an hourly mean in the dataset \cite{energigrandata}. We retain its recorded scale because the source documentation leaves the unit and sensor plane unconfirmed. The January window ends on the 30th.
+
+At Europlátano, a profile combines category, island, cultivated area and altitude. Several farms can share the same profile. We average repeated records within a profile-day and retain pairs observed at both ends of the horizon. An unmatched profile-day provides no observation of its future production. We select 20,000 training pairs per window in proportion to historical quarter, category and island. The base inputs comprise the profile attributes, recorded daily weather and issue-date calendar features.
+
+\subsection{Forecast formulations and controls}
+
+We compare direct networks with and without the origin observation $b_t$ as an input. The model without $b_t$ uses a constant column to preserve the input dimension. The residual network learns an additive correction to $b_t$. For horizon $h$, inputs $x_t$ and training target range $s_y$, its forecast is
+\[
+    \widehat y_{t+h}=\max\{0,\ b_t+s_y f_\theta(x_t)\}.
+\]
+The network output $f_\theta(x_t)$ starts at zero, so the initial residual forecast equals the origin observation. The direct forecasts start from the training median. Ridge regression gives a linear correction to the same origin observation using the residual inputs.
+
+The residual variants can also use recent history. For Europlátano, we include the median production and the number of observed production days for the same profile over the preceding 28 and 84 days, plus the time since the last observation. For Infecar, we include generation lags of 1, 3, 24, 48 and 168 hours. We use training medians and missingness indicators for incomplete lagged features.
+
+At Infecar, we evaluate two additional sets of weather inputs. The first adds station radiation and temperature lagged by 24, 48 and 168 hours. The second also adds forecasts of both variables for the target hour. A separate ridge model for each variable uses the origin reading, its available lags and calendar features for the target hour. Each forecast uses the model fitted at the start of the UTC month containing the origin, even when the target falls in the next month. Fitting uses pairs whose target readings precede that month boundary and whose origin and target readings are both present. With fewer than 168 such pairs, the forecast repeats the origin reading. We floor the ridge radiation prediction at zero.
+
+\subsection{Metamorphic penalties}
+
+Each rule specifies an input transformation, an applicability condition and a violation term $v_r$. We call the supervised model S and the model trained with rule penalties M. The two models share their architecture, inputs, supervised loss and training budget. M adds $\lambda \sum_r \overline{v}_r/3$ to the supervised loss. Each $\overline{v}_r$ is the mean over eligible examples in the batch and is zero for a batch with no eligible examples. The divisor is fixed at three, and $\lambda$ is $0.01$ for TabNet and $1$ for KAN. We scale forecasts by the training target range. The supervised loss uses the signed prediction before truncation, and the rule penalties use the final nonnegative forecast.
+
+The original Infecar rules perturb radiation, cell temperature and grid exchange at the origin hour. The grid rule treats lower import at issue and higher generation 24 hours later as a sensitivity hypothesis on a lagged input. The revised penalty uses a single rule. It increases the forecast of the station's hourly mean radiation for the target hour by 10\% when the base input exceeds 10 on the recorded scale, holding the other inputs fixed. For base and perturbed generation forecasts $p$ and $p'$ in Wh, the hinge is $v=\max(0,p-p')/s_y$, where $s_y$ is the training target range. The resulting addition to the loss is $\lambda\overline{v}/3$. The revised test uses 20\% and 30\% increases with the same eligibility condition.
+
+The Europlátano rules check proportionality in cultivated area, a nondecreasing response to more rainfall, and invariance to small humidity changes. The rainfall direction is a sensitivity hypothesis for the recorded inputs. Its agronomic interpretation would require information on water deficit, irrigation and drainage. Humidity perturbations are expressed in percentage points of relative humidity.
+
+For area, both tests expect the forecast for the profile-day mean to scale by the area multiplier. This proportionality would hold if each contributing farm's area scaled by the same factor with its output per unit area and the composition and weights of the mean held fixed. The original transformation changes area alone. The linked transformation also scales the production observation at issue, the residual anchor and the available production medians. The area training penalty divides the absolute departure from proportionality by the magnitude of the expected forecast, with a training-derived lower bound. We use both transformations to evaluate the same pairs fitted with the original rules. A separate ablation refits M with the linked rule. Appendix Table~\ref{tab:metamorphic-rules} lists the transformations for both cases.
+
+\subsection{Training and configuration selection}
+\label{sec:selection}
+
+We run the six comparisons in Appendix Table~\ref{tab:experiment-ablation} with TabNet for Europlátano and KAN for Infecar \cite{tabnet,Liu2024KAN}. Each S--M pair uses five matched seeds, Adam with a learning rate of $0.0005$, batches of 256 and 50 epochs. We take the first epoch attaining the lowest validation MAE. The supervised loss is squared error except in the absolute-error and Huber comparisons. We set the Huber threshold to the larger of the training median of $|y_{t+h}-b_t|$ and 1\% of the training target range.
+
+For each candidate, we average the validation MAE of M over seeds within each window. A candidate qualifies if its MAE is lower than those of the matched constrained control and the uncorrected forecast $b_t$ in at least three of four windows. We select the qualifying candidate with the lowest aggregate validation MAE in each case and repeat that comparison in the second architecture. This procedure selected the residual forecast with production history and absolute loss for Europlátano, and the residual forecast with generation and weather history, local weather forecasts and the revised radiation rule for Infecar.
+
+The common configuration uses validation windows that overlap earlier tests. For example, the 608 October 2024 test observations at Infecar also belong to the November validation window. At Europlátano, 11,368 profile-days appear in both the 2022 test and the 2023 validation window. The purges apply within each window. The historical tests describe the configurations selected across those windows.
+
+We also evaluate the selected Europlátano configuration and the basic residual control on a later reserve of 2,012 pairs across 38 target dates from 1 January to 26 February 2026. Earlier design work counted rows for these dates. The reserve forecasts were scored after the configuration was fixed. We fit on a capped pre-2025 training pool and select epochs on the purged 2025 validation window.
+
+\subsection{Evaluation of accuracy and rule conformity}
+
+All forecasts in a paired comparison use the same test observations. We measure MAE in kg or Wh, weighting the historical Europlátano years equally and pooling across hours at Infecar. The reserve pools its matched profile-days. We define daylight by positive solar elevation at the midpoint of the target hour \cite{noaasolar}. The replication package reports $R^2$ as a secondary metric.
+
+For each accuracy contrast, we subtract the candidate's MAE from the comparator's MAE. We use 20,000 replicates of paired seeds and circular blocks of target dates. Blocks span 56 days for historical Europlátano, seven days for Infecar and seven or 14 days for the reserve. Bonferroni intervals target simultaneous 95\% coverage within each family. There are 36 primary and six secondary comparisons at Europlátano, 48 primary and four secondary comparisons at Infecar, and eight comparisons per reserve block length. Infecar has a separate 48-comparison family for the primary daylight analysis and a single paired comparison for daylight TabNet.
+
+For rule conformity, we apply identical eligible perturbations to S and M. The tolerance for each window is 1\% of the interquartile range of its validation targets. The area check counts a failure when $|p'-ap|$ exceeds that tolerance in kg, where $a$ is the area multiplier. The denominator used to train with the area rule has no role in this count. The original grid rule requires an increase greater than the tolerance. For the revised radiation rule we first report every daylight decrease at zero tolerance, then report decreases exceeding the validation-based tolerance for daylight and for all eligible hours. We describe the response by its sign and magnitude in Wh. A flat control returns the S base forecast for every perturbed input, so it preserves S's base MAE and ties on every radiation check.
+
+We express the reduction in failures as the S rate minus the M rate in percentage points, pooling the counts across eligible rows, perturbation magnitudes, seeds and windows. We resample the same blocks and paired seeds as for MAE, retaining all checks for an observation within the same draw. Each replicate recomputes the pooled numerators and denominator. Percentile intervals are pointwise 95\% intervals conditional on the selected configurations and observed windows. The replication package includes the contrasts by window, rule and magnitude.
+
+OpenAI Codex assisted with implementing the experiment and replication scripts.

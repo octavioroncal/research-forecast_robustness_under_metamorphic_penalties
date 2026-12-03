@@ -1,0 +1,47 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=23mm,bottom=24mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,placeins,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Forecast robustness under metamorphic penalties. Evidence from banana production and photovoltaic generation},pdfauthor={Octavio Roncal Andrés and colleagues}}
+\setlength{\emergencystretch}{1.2em}
+\renewcommand{\topfraction}{.90}
+\renewcommand{\bottomfraction}{.80}
+\renewcommand{\textfraction}{.10}
+\renewcommand{\floatpagefraction}{.68}
+\raggedbottom
+
+\title{Forecast robustness under metamorphic penalties\\
+Evidence from banana production and photovoltaic generation}
+\author{\normalsize Octavio Roncal Andrés\thanks{Corresponding author. Email: \href{mailto:octavio.roncal@ulpgc.es}{octavio.roncal@ulpgc.es}.},
+  José J. Hernández-Cabrera, José Évora-Gómez,\\
+  \normalsize José H. Gálvez, Mario Caballero and Ana María Plácido\\[4pt]
+  \small University of Las Palmas de Gran Canaria, Las Palmas de Gran Canaria, Spain}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Forecasts used to compare operating scenarios need to respond plausibly when inputs change. We propose an evaluation protocol for neural forecasts trained with metamorphic penalties. It combines rule failures, signed forecast responses and mean absolute error (MAE) on observed outcomes, and tests whether measured gains depend on how the input change is defined. We apply the protocol to 24-hour photovoltaic generation forecasts at Infecar and 28-day banana production forecasts using the Europlátano dataset. In daylight at Infecar, increasing the station radiation forecast for the target hour by 20\% and 30\% yielded fewer decreases at zero tolerance after penalty training. The rate fell from 92.7\% to 2.2\% for Kolmogorov--Arnold networks (KAN) and from 75.6\% to 53.8\% for TabNet. For KAN, mean absolute changes fell from 46.9 to 8.6 watt-hours and from 69.3 to 12.5 watt-hours, respectively. Paired daylight MAE intervals included zero. At Europlátano, historical reductions in failures largely disappeared when the area perturbation also scaled production inputs on the same fitted models. On a later 38-date reserve, the linked test yielded a 2.24-percentage-point reduction in the TabNet failure rate, with an uncertain MAE difference. These results identify when a lower failure rate accompanies a smaller response or depends on the perturbation.
+\end{abstract}
+
+\noindent\textbf{Keywords}\quad metamorphic testing, forecast robustness, constrained learning, banana production, photovoltaic generation
+
+\input{sections/introduction}
+\input{sections/methods}
+\FloatBarrier
+\section{Results}
+
+The historical comparisons are exploratory. Some historical test observations recur in later validation windows used for configuration selection (Section~\ref{sec:selection}). We use the same test observations for both arms of each comparison. Tables~\ref{tab:experiment-accuracy} and~\ref{tab:experiment-failures} report MAE and rule failures for the selected pairs. The accuracy table includes persistence, which repeats the generation or production observed at issue.
+
+\input{sections/energy}
+\input{sections/experiment-results}
+\FloatBarrier
+\input{sections/banana}
+\input{sections/reserve}
+\FloatBarrier
+\input{sections/discussion}
+\input{sections/references}
+\appendix
+\input{sections/supplement}
+\end{document}

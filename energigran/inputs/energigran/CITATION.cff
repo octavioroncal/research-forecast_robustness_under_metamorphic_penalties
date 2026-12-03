@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Picota Case Study Dataset: Energigran (Curated Training Table)"
+message: "If you use this dataset, please cite it using this metadata and replace TODO fields before publication."
+type: dataset
+authors:
+  - name: "Octavio Roncal Andrés"
+version: 1.0.0
+date-released: "2026-03-17"
+license: "CC-BY-NC-4.0"
+repository-code: "https://github.com/picota-dt/picota"
+url: "https://doi.org/10.5281/zenodo.19093945"
+doi: "10.5281/zenodo.19093945"
+abstract: "Curated public release package with the final preprocessed Energigran training table for Picota, including documentation and validation scripts."
+keywords:
+  - picota
+  - digital twins
+  - metamorphic testing
+  - time series forecasting
+  - energy
+preferred-citation:
+  type: dataset
+  title: "Picota Case Study Dataset: Energigran (Curated Training Table)"
+  authors:
+    - name: "Octavio Roncal Andrés"
+  version: 1.0.0
+  date-released: "2026-03-17"
+  doi: "10.5281/zenodo.19093945"

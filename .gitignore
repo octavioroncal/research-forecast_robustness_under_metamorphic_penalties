@@ -1,0 +1,23 @@
+# Python environments and generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
+
+# Local builds and experiment runs
+/journal/build/
+/journal/replication/build/
+/journal/replication/runs/
+
+# Source observations and row-level model artifacts
+/europlatano/inputs/europlatano-v1.0.0.zip
+/europlatano/inputs/europlatano/data/
+/energigran/inputs/energigran/data/
+*.npz
+*.pt
+*.pth
+*.tsv

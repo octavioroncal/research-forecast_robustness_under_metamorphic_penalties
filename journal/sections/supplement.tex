@@ -1,0 +1,54 @@
+\section{Configurations and rule definitions}
+\label{app:method-details}
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Six comparisons. Each forecasting variant has a matched supervised and penalised arm. For the revised rules, S is the supervised arm of the matched control.}
+\label{tab:experiment-ablation}
+\begin{tabular}{@{}p{.17\linewidth}>{\raggedright\arraybackslash}p{.35\linewidth}>{\raggedright\arraybackslash}p{.39\linewidth}@{}}
+\toprule
+Comparison & Control & Change \\
+\midrule
+Origin value & Direct forecast without origin production or generation & Add the origin target observation \\
+Residual & Direct forecast with origin observation & Learn a correction to the origin observation \\
+History & Basic residual forecast & Add past production or generation features \\
+Loss & Residual with recent history and squared loss & Replace squared loss with absolute-error or Huber loss \\
+Weather & Infecar residual forecast with history & Add lagged weather, then forecasts of target-hour weather \\
+Rule & Residual forecast with original rules & Link area and production changes at Europlátano or constrain the response to target-hour radiation at Infecar \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Rule magnitudes and forecast responses. The symbols $p$ and $p'$ denote base and transformed forecasts. Humidity changes add Gaussian noise with standard deviations in percentage points of relative humidity.}
+\label{tab:metamorphic-rules}
+\begin{tabular}{@{}p{.38\linewidth}lll@{}}
+\toprule
+Perturbed input & Training & Test & Expected response \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Infecar}} \\
+Origin radiation (original) & $\times1.10$ & $\times1.20,\ \times1.30$ & $p'\geq p$ \\
+Origin cell temperature (original) & $\times1.05$ & $\times1.10,\ \times1.15$ & $p'\leq p$ \\
+Origin grid import (original) & $\times0.90$ & $\times0.80,\ \times0.70$ & $p'>p$ \\
+Target-hour radiation forecast (revised) & $\times1.10$ & $\times1.20,\ \times1.30$ & $p'\geq p$ \\
+\addlinespace
+\multicolumn{4}{@{}l}{\textit{Europlátano}} \\
+Area only (original) or area and production features (linked) & $\times1.20$ & $\times1.30,\ \times1.40$ & $p'=ap$ \\
+Rainfall & $\times1.10$ & $\times1.20,\ \times1.30$ & $p'\geq p$ \\
+Humidity & $\sigma=0.02$ & $\sigma=0.04,\ 0.06$ & $p'=p$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Multiplicative rules apply to positive inputs, and the single revised radiation rule requires a base input greater than 10 on the recorded scale. For humidity, both the original and perturbed values must be between 0 and 100. In the area rule, $a$ is the multiplier. Its training denominator is floored at the larger of 1\% of the training target interquartile range and $10^{-6}$ of the training target range, in target units. The Infecar grid training penalty has zero margin, and the held-out check uses the strict increase specified in Section~\ref{sec:methods}.
+
+\FloatBarrier
+\subsection{Accuracy ablations}
+\label{app:accuracy-ablations}
+
+At Infecar, the local weather models improved on weather persistence for ambient temperature in all four months and for daylight radiation in three. Adding their forecasts to KAN M gave an MAE gain of 1.1~Wh ($-13.8$ to $13.3$) over the matched model with weather history (Table~\ref{tab:experiment-ablation-scores}).
+
+At Europlátano, including origin production reduced supervised MAE by 75.3~kg (65.7 to 84.8) in the direct model. Adding recent history to the residual model reduced supervised MAE by 16.2~kg (7.9 to 23.9). Using absolute-error loss reduced M's MAE by 58.7~kg (52.7 to 65.4). In the rule ablation, both M fits used the residual model with recent history and squared error. The fit with the linked area penalty reduced MAE by 20.1~kg (9.1 to 32.9) compared with the fit with the original penalty. This gain measures the effect of changing the training penalty in that comparison.
+
+\input{sections/experiment-ablation}

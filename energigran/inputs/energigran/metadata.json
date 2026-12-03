@@ -1,0 +1,50 @@
+{
+  "title": "Picota Case Study Dataset: Energigran (Curated Training Table)",
+  "description": "Curated public dataset package for the Picota Energigran experiment, including the final preprocessed TSV table, validation scripts and technical documentation.",
+  "creators": [
+    {
+      "name": "Octavio Roncal Andrés",
+      "orcid": "0000-0003-3503-3833",
+      "affiliation": "ULPGC"
+    }
+  ],
+  "keywords": [
+    "picota",
+    "digital twins",
+    "metamorphic testing",
+    "time series forecasting",
+    "energy",
+    "dataset"
+  ],
+  "license": "CC-BY-NC-4.0",
+  "version": "1.0.0",
+  "upload_type": "dataset",
+  "publication_date": "TODO-YYYY-MM-DD",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/picota-dt/picota",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "pending",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-article"
+    }
+  ],
+  "subjects": [
+    {
+      "term": "Machine Learning"
+    },
+    {
+      "term": "Digital Twins"
+    },
+    {
+      "term": "Time Series Forecasting"
+    },
+    {
+      "term": "Energy Systems"
+    }
+  ],
+  "notes": "TODO: Validate legal compatibility of Energigran source data and confirm final creator/license metadata before Zenodo publication."
+}

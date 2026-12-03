@@ -1,0 +1,106 @@
+{
+  "2024-10": {
+    "Infecar.radiation/total": {
+      "n": 607,
+      "local_mae": 1244.828502623309,
+      "persistencia_mae": 1259.723373350906,
+      "fallback": 0
+    },
+    "Infecar.radiation/diurno": {
+      "n": 297,
+      "local_mae": 2275.310509651436,
+      "persistencia_mae": 2547.087481070707,
+      "fallback": 0
+    },
+    "Infecar.temperature/total": {
+      "n": 607,
+      "local_mae": 1.8349455923030142,
+      "persistencia_mae": 1.923639449752883,
+      "fallback": 0
+    },
+    "Infecar.temperature/diurno": {
+      "n": 297,
+      "local_mae": 2.5824476772244047,
+      "persistencia_mae": 2.9151153838383834,
+      "fallback": 0
+    }
+  },
+  "2024-11": {
+    "Infecar.radiation/total": {
+      "n": 561,
+      "local_mae": 1070.8165470835045,
+      "persistencia_mae": 973.9539850142601,
+      "fallback": 0
+    },
+    "Infecar.radiation/diurno": {
+      "n": 266,
+      "local_mae": 1989.1862635288073,
+      "persistencia_mae": 2018.3381666804514,
+      "fallback": 0
+    },
+    "Infecar.temperature/total": {
+      "n": 561,
+      "local_mae": 2.20013398822506,
+      "persistencia_mae": 2.3723333279857393,
+      "fallback": 0
+    },
+    "Infecar.temperature/diurno": {
+      "n": 266,
+      "local_mae": 2.5395112625963217,
+      "persistencia_mae": 2.945768744360902,
+      "fallback": 0
+    }
+  },
+  "2024-12": {
+    "Infecar.radiation/total": {
+      "n": 744,
+      "local_mae": 721.3669517004774,
+      "persistencia_mae": 643.2491957553764,
+      "fallback": 0
+    },
+    "Infecar.radiation/diurno": {
+      "n": 310,
+      "local_mae": 1565.7056413717007,
+      "persistencia_mae": 1507.596017512903,
+      "fallback": 0
+    },
+    "Infecar.temperature/total": {
+      "n": 744,
+      "local_mae": 1.9636040653559128,
+      "persistencia_mae": 2.0540261048387096,
+      "fallback": 0
+    },
+    "Infecar.temperature/diurno": {
+      "n": 310,
+      "local_mae": 2.4469134895852487,
+      "persistencia_mae": 2.575061570967742,
+      "fallback": 0
+    }
+  },
+  "2025-01": {
+    "Infecar.radiation/total": {
+      "n": 675,
+      "local_mae": 838.9366979391266,
+      "persistencia_mae": 816.0907439896297,
+      "fallback": 0
+    },
+    "Infecar.radiation/diurno": {
+      "n": 288,
+      "local_mae": 1767.3095590417786,
+      "persistencia_mae": 1881.1359923055554,
+      "fallback": 0
+    },
+    "Infecar.temperature/total": {
+      "n": 675,
+      "local_mae": 1.7896211958055552,
+      "persistencia_mae": 1.956120831111111,
+      "fallback": 0
+    },
+    "Infecar.temperature/diurno": {
+      "n": 288,
+      "local_mae": 2.650712368333667,
+      "persistencia_mae": 3.1102807881944443,
+      "fallback": 0
+    }
+  }
+}

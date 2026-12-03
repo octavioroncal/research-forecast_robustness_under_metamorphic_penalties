@@ -1,0 +1,20 @@
+{
+  "record_url": "https://zenodo.org/records/19093945",
+  "metadata_endpoint": "https://zenodo.org/api/records/19093945",
+  "date_checked": "2026-11-21",
+  "title": "Picota Case Study Dataset: Energigran (Curated Training Table)",
+  "creators": [
+    {
+      "name": "Roncal Andrés, Octavio",
+      "affiliation": "Universidad de Las Palmas de Gran Canaria"
+    }
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-03-18",
+  "doi": "10.5281/zenodo.19093945",
+  "access_right": "restricted",
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "files_in_public_response": 0
+}

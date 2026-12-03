@@ -1,0 +1,15 @@
+{
+  "description": "The archived study and the relocated sources use the same fitting recipe. Compatibility is restricted to the source fingerprint listed here. Each checkpoint still has to match its job and data hash.",
+  "archived_protocol": "c5942b181dcb7d7b43d656de4d4cb414389fc19dffc27626df1d52f66c8c4c0b",
+  "relocated_protocol": "6038cf09c1ff3fea3f363c38f18a34f327401437ff27bbe6b727ff6efeeed102",
+  "training_sources_sha256": {
+    "data.py": "82f7733396a899bd163d89ba05498bed0830c2579dc8468b02158a6901fb9d56",
+    "experiment.py": "b3d82330fc862ec56305e16ffb13b20aa934c8b99183d8d51cd1b161a3c668e6",
+    "vendor/manifest.json": "63ec66ae9bf035cf87773f0160a63f5b29049199f8aa45b7afc446b07ce44b1a",
+    "torch": "2.15.0"
+  },
+  "archived_training_sources_sha256": {
+    "data.py": "dcde2e3e975015483fd7f5cc3868e73fb4c6b804776bc9fe0b6a812122320b6a",
+    "experiment.py": "7797e1b76671ccdb68a5958ddbc6727653c86448942645bdb5f957a137425f98"
+  }
+}

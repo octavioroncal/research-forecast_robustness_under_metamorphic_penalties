@@ -1,0 +1,72 @@
+{
+  "generated_at_utc": "2026-03-18T12:57:21.946582Z",
+  "datasets": {
+    "energigran": {
+      "file": "data/energigran/energigran.tsv",
+      "rows": 6253,
+      "columns": 7,
+      "headers": [
+        "instant",
+        "generation",
+        "grid",
+        "consumption",
+        "Infecar.radiation",
+        "Infecar.temperature",
+        "cellTemperature"
+      ],
+      "file_size_bytes": 439140,
+      "time_range_utc": {
+        "min": "2024-04-17T11:00:00Z",
+        "max": "2025-01-30T09:00:00Z"
+      },
+      "missing_counts": {
+        "instant": 0,
+        "generation": 0,
+        "grid": 0,
+        "consumption": 0,
+        "Infecar.radiation": 31,
+        "Infecar.temperature": 31,
+        "cellTemperature": 31
+      },
+      "numeric_stats": {
+        "generation": {
+          "count": 6253,
+          "min": 0.0,
+          "max": 10141.29,
+          "mean": 1541.697094194782
+        },
+        "grid": {
+          "count": 6253,
+          "min": -4894.5,
+          "max": 10000.2,
+          "mean": 1673.1818167279719
+        },
+        "consumption": {
+          "count": 6253,
+          "min": 0.0,
+          "max": 10035.75,
+          "mean": 2668.5955381416916
+        },
+        "Infecar.radiation": {
+          "count": 6222,
+          "min": 0.0,
+          "max": 21413.390244,
+          "mean": 3707.5512312922233
+        },
+        "Infecar.temperature": {
+          "count": 6222,
+          "min": 11.978049,
+          "max": 42.312195,
+          "mean": 23.633836178559893
+        },
+        "cellTemperature": {
+          "count": 6222,
+          "min": 9.697561,
+          "max": 62.119512,
+          "mean": 26.860800563966407
+        }
+      },
+      "categorical_stats": {}
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "europlatano": {
+    "source_sha256": "6c4dc9c70135994440f104db9cab9fb9895b423515a892a9bef0bb4452919143",
+    "pair_count": 182492,
+    "windows": {
+      "2022": {
+        "train": {
+          "n": 20000,
+          "row_id_sha256": "79401b30751d7d4538c62641ff746eabfa919d52fa5eb8b0646ec919fccbcafe"
+        },
+        "val": {
+          "n": 16306,
+          "row_id_sha256": "5a32d8e48e9bf7a259bbdcad70722345bc77f323ad107ea32ae64a5a254fc200"
+        },
+        "test": {
+          "n": 12327,
+          "row_id_sha256": "1ef1c2565889f4fdebff19ad914708d9f7a71941a7771c8a91546bac24983066"
+        }
+      },
+      "2023": {
+        "train": {
+          "n": 20000,
+          "row_id_sha256": "6fe92624b30773ea48907a25c2925bde3eec70ee301026a16aa1191fd4d1fc6c"
+        },
+        "val": {
+          "n": 11368,
+          "row_id_sha256": "9967f3320ee94df953dc9f8c92cf45d8b146fb8eca8904d4625f99b2cdfc9aa7"
+        },
+        "test": {
+          "n": 16909,
+          "row_id_sha256": "e046498a7b788cddf0e7f41c439a0faebfae35a95db381ccadb563222b55c114"
+        }
+      },
+      "2024": {
+        "train": {
+          "n": 20000,
+          "row_id_sha256": "d3baa4f923bc5e7c4274762ebad02c3d108b8b08d1ae72902b64d9daca1a914b"
+        },
+        "val": {
+          "n": 15705,
+          "row_id_sha256": "03dab166c4dab2f9edf7a6786c1b3ed48f730c38aec981ef3e214fcf72c3d576"
+        },
+        "test": {
+          "n": 17989,
+          "row_id_sha256": "645fb47f5ef0d66bb9d056e7d2b789265da9815aa6596a2945dc70f5f9c01ff6"
+        }
+      },
+      "2025": {
+        "train": {
+          "n": 20000,
+          "row_id_sha256": "7354fd2e11f433a1ac2051936b5d061d6cb0b188419cceee174e150fa62f8e5d"
+        },
+        "val": {
+          "n": 16425,
+          "row_id_sha256": "b61b913e19c7c74de0179d12c179839cff244db474336403088eb982da2671b8"
+        },
+        "test": {
+          "n": 17535,
+          "row_id_sha256": "31b4b87f25b146e43e4a3f687dcdf90b579bc7542af9b5c997c6a67e2d4a0655"
+        }
+      }
+    }
+  },
+  "energigran": {
+    "source_sha256": "231cd7516cf97f14166e1d0feae3d62788c364d948868269753dcea631fdd335",
+    "pair_count": 6085,
+    "windows": {
+      "2024-10": {
+        "train": {
+          "n": 3046,
+          "row_id_sha256": "128867700ff49bd776e468252488c2422184a39c157ad25fa5fd10e7c468355f"
+        },
+        "val": {
+          "n": 398,
+          "row_id_sha256": "998b527a7b6a2f0701c967d00f0bc52c45031e3efefc889ee8f8db19f197f72d"
+        },
+        "test": {
+          "n": 608,
+          "row_id_sha256": "3c1b948f9673a7f42b4ea7bfd37da65cd3e00ad70a0c65e531b94d922e8992e9"
+        }
+      },
+      "2024-11": {
+        "train": {
+          "n": 3444,
+          "row_id_sha256": "c8874f962f7391621cc5c9b9a4ccffe763fb4dbb2808a5a10b56e60003b5a8a5"
+        },
+        "val": {
+          "n": 608,
+          "row_id_sha256": "3c1b948f9673a7f42b4ea7bfd37da65cd3e00ad70a0c65e531b94d922e8992e9"
+        },
+        "test": {
+          "n": 589,
+          "row_id_sha256": "166b3123526045eea31e9058164ffd898fefb36b3dbae2b68c243716513c2b65"
+        }
+      },
+      "2024-12": {
+        "train": {
+          "n": 4076,
+          "row_id_sha256": "5e025c8776a301de2af94101f4c51fbf182e99604cc39d3362e23999c6118802"
+        },
+        "val": {
+          "n": 565,
+          "row_id_sha256": "5ff71e37eabeaa442b1c074c3a2bc38cede3ae12f4225665094eb2661f6a3305"
+        },
+        "test": {
+          "n": 744,
+          "row_id_sha256": "8d74e4c02c278f26bdde51ea44485f3b9ce78c71198449577d5ae2709af575ec"
+        }
+      },
+      "2025-01": {
+        "train": {
+          "n": 4641,
+          "row_id_sha256": "692b20690941a9cf974095d62e53112145680ffca6506732a78e8783af96c7eb"
+        },
+        "val": {
+          "n": 720,
+          "row_id_sha256": "445c6335a6b5576017c444be147f6779201b95b816e9f7809e97fd4a9724a2b7"
+        },
+        "test": {
+          "n": 676,
+          "row_id_sha256": "a4454c64f8aea228643472018cdf80f5483dbe4b51a913d8867388503e139d77"
+        }
+      }
+    }
+  }
+}

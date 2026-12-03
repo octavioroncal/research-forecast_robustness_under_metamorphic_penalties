@@ -1,0 +1,785 @@
+{
+  "europlatano": {
+    "mae_r2": {
+      "directa_con_origen/M": {
+        "MAE": 514.4065565347535,
+        "R2": 0.5787198899281862,
+        "n": 64760
+      },
+      "directa_con_origen/S": {
+        "MAE": 478.66239193823964,
+        "R2": 0.5886670712399283,
+        "n": 64760
+      },
+      "directa_sin_origen/M": {
+        "MAE": 571.9948428866135,
+        "R2": 0.45797943371961075,
+        "n": 64760
+      },
+      "directa_sin_origen/S": {
+        "MAE": 554.0057443801646,
+        "R2": 0.47438412285966214,
+        "n": 64760
+      },
+      "persistencia/P": {
+        "MAE": 511.02507543912344,
+        "R2": 0.4937666579774158,
+        "n": 64760
+      }
+    },
+    "contrastes": {
+      "directa_sin_origen: M frente a S": {
+        "ganancia_mae": -17.98909850644883,
+        "ic": [
+          -32.73082687808064,
+          -6.038588883790649
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "directa_sin_origen: M frente a persistencia": {
+        "ganancia_mae": -60.96976744749007,
+        "ic": [
+          -79.28904375921682,
+          -40.718408133768875
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "directa_sin_origen: S frente a persistencia": {
+        "ganancia_mae": -42.980668941041245,
+        "ic": [
+          -60.46372152849579,
+          -23.64947732063864
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "directa_con_origen: M frente a S": {
+        "ganancia_mae": -35.744164596513784,
+        "ic": [
+          -45.35841017017406,
+          -26.61382005975341
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "directa_con_origen: M frente a persistencia": {
+        "ganancia_mae": -3.3814810956299803,
+        "ic": [
+          -18.727206205616167,
+          13.97642151012905
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "directa_con_origen: S frente a persistencia": {
+        "ganancia_mae": 32.362683500883804,
+        "ic": [
+          19.124215229036686,
+          46.925458890042194
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "directa_con_origen: M frente a control M": {
+        "ganancia_mae": 57.588286351860084,
+        "ic": [
+          43.968171135168085,
+          68.97205382291592
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      },
+      "directa_con_origen: S frente a control S": {
+        "ganancia_mae": 75.34335244192505,
+        "ic": [
+          65.69087514642737,
+          84.75974129107622
+        ],
+        "replicas_validas": 20000,
+        "familia": 36,
+        "bloque_dias": 56
+      }
+    },
+    "reglas": {
+      "directa_con_origen/M": {
+        "original/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 222977,
+          "tasa": 0.6886256948733787,
+          "media_cambio_absoluto": 69.82987314535326,
+          "fraccion_respuesta_no_nula": 0.7465750463248919,
+          "descensos": 8259,
+          "aumentos": 233482
+        },
+        "original/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 227470,
+          "tasa": 0.7025015441630637,
+          "media_cambio_absoluto": 91.81139537275777,
+          "fraccion_respuesta_no_nula": 0.7478103767757875,
+          "descensos": 8341,
+          "aumentos": 233800
+        },
+        "original/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 15,
+          "tasa": 4.639581819025379e-05,
+          "media_cambio_absoluto": 0.11314649663264839,
+          "fraccion_respuesta_no_nula": 0.741488687152998,
+          "descensos": 120083,
+          "aumentos": 119644
+        },
+        "original/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 45,
+          "tasa": 0.0001391680841193753,
+          "media_cambio_absoluto": 0.17114442393843282,
+          "fraccion_respuesta_no_nula": 0.7417999072212772,
+          "descensos": 120208,
+          "aumentos": 119653
+        },
+        "original/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 4945,
+          "tasa": 0.08794237951271563,
+          "media_cambio_absoluto": 9.671709396568858,
+          "fraccion_respuesta_no_nula": 0.7541525875866975,
+          "descensos": 17075,
+          "aumentos": 25331
+        },
+        "original/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 6146,
+          "tasa": 0.10930108483016183,
+          "media_cambio_absoluto": 14.31470221972511,
+          "fraccion_respuesta_no_nula": 0.7556820202738752,
+          "descensos": 17081,
+          "aumentos": 25411
+        }
+      },
+      "directa_con_origen/S": {
+        "original/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 290809,
+          "tasa": 0.898113032736257,
+          "media_cambio_absoluto": 66.7731839083522,
+          "fraccion_respuesta_no_nula": 0.971846819024089,
+          "descensos": 33569,
+          "aumentos": 281115
+        },
+        "original/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 296644,
+          "tasa": 0.9161334156886968,
+          "media_cambio_absoluto": 87.19000954528606,
+          "fraccion_respuesta_no_nula": 0.9731933292155651,
+          "descensos": 33556,
+          "aumentos": 281564
+        },
+        "original/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 71,
+          "tasa": 0.00021960687276720124,
+          "media_cambio_absoluto": 0.17002601113705723,
+          "fraccion_respuesta_no_nula": 0.9661310527211148,
+          "descensos": 156382,
+          "aumentos": 155973
+        },
+        "original/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 206,
+          "tasa": 0.0006370805628575847,
+          "media_cambio_absoluto": 0.25730244702896804,
+          "fraccion_respuesta_no_nula": 0.9662718416576466,
+          "descensos": 155816,
+          "aumentos": 156628
+        },
+        "original/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 7460,
+          "tasa": 0.13266939356215543,
+          "media_cambio_absoluto": 11.086221963212001,
+          "fraccion_respuesta_no_nula": 0.9672594700337898,
+          "descensos": 26182,
+          "aumentos": 28207
+        },
+        "original/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 9302,
+          "tasa": 0.16542770762937933,
+          "media_cambio_absoluto": 16.315635632182104,
+          "fraccion_respuesta_no_nula": 0.9678819135692691,
+          "descensos": 26176,
+          "aumentos": 28248
+        }
+      },
+      "directa_sin_origen/M": {
+        "original/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 219802,
+          "tasa": 0.6788202594193947,
+          "media_cambio_absoluto": 149.62101908180105,
+          "fraccion_respuesta_no_nula": 0.8395861642989499,
+          "descensos": 2312,
+          "aumentos": 269546
+        },
+        "original/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 231526,
+          "tasa": 0.7150277949351451,
+          "media_cambio_absoluto": 196.18432349794267,
+          "fraccion_respuesta_no_nula": 0.840762816553428,
+          "descensos": 2261,
+          "aumentos": 269978
+        },
+        "original/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 42,
+          "tasa": 0.0001299082909327106,
+          "media_cambio_absoluto": 0.12589741099511867,
+          "fraccion_respuesta_no_nula": 0.8346050942608373,
+          "descensos": 134704,
+          "aumentos": 135128
+        },
+        "original/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 146,
+          "tasa": 0.0004515231173650843,
+          "media_cambio_absoluto": 0.19081335914204162,
+          "fraccion_respuesta_no_nula": 0.8349002628730477,
+          "descensos": 135094,
+          "aumentos": 134871
+        },
+        "original/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 6225,
+          "tasa": 0.11070602881024365,
+          "media_cambio_absoluto": 12.382245657667545,
+          "fraccion_respuesta_no_nula": 0.8621554330428597,
+          "descensos": 21458,
+          "aumentos": 27021
+        },
+        "original/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 7611,
+          "tasa": 0.1353547928152232,
+          "media_cambio_absoluto": 18.35555192223869,
+          "fraccion_respuesta_no_nula": 0.8629201493864486,
+          "descensos": 21507,
+          "aumentos": 27015
+        }
+      },
+      "directa_sin_origen/S": {
+        "original/Area@1.3": {
+          "elegibles": 323800,
+          "fallos": 285458,
+          "tasa": 0.8815873996294009,
+          "media_cambio_absoluto": 136.15548186505302,
+          "fraccion_respuesta_no_nula": 0.9651204447189623,
+          "descensos": 31254,
+          "aumentos": 281252
+        },
+        "original/Area@1.4": {
+          "elegibles": 323800,
+          "fallos": 292680,
+          "tasa": 0.9038912909203212,
+          "media_cambio_absoluto": 177.37790395341202,
+          "fraccion_respuesta_no_nula": 0.9671741815935763,
+          "descensos": 31242,
+          "aumentos": 281929
+        },
+        "original/Territory.Humidity@0.04": {
+          "elegibles": 323305,
+          "fallos": 161,
+          "tasa": 0.000497981781908724,
+          "media_cambio_absoluto": 0.20762678812948465,
+          "fraccion_respuesta_no_nula": 0.9567652835557755,
+          "descensos": 155034,
+          "aumentos": 154293
+        },
+        "original/Territory.Humidity@0.06": {
+          "elegibles": 323350,
+          "fallos": 497,
+          "tasa": 0.0015370341734962116,
+          "media_cambio_absoluto": 0.3152733894400377,
+          "fraccion_respuesta_no_nula": 0.9569197464048245,
+          "descensos": 155360,
+          "aumentos": 154060
+        },
+        "original/Territory.Precipitation@1.2": {
+          "elegibles": 56230,
+          "fallos": 7570,
+          "tasa": 0.13462564467366175,
+          "media_cambio_absoluto": 14.042106262061745,
+          "fraccion_respuesta_no_nula": 0.9534234394451361,
+          "descensos": 25696,
+          "aumentos": 27915
+        },
+        "original/Territory.Precipitation@1.3": {
+          "elegibles": 56230,
+          "fallos": 9485,
+          "tasa": 0.1686821981148853,
+          "media_cambio_absoluto": 20.700748461063263,
+          "fraccion_respuesta_no_nula": 0.9541881557887248,
+          "descensos": 25657,
+          "aumentos": 27997
+        }
+      }
+    }
+  },
+  "energigran": {
+    "mae_r2": {
+      "directa_con_origen/M": {
+        "MAE": 480.4024854519679,
+        "R2": 0.7790910715997412,
+        "n": 2617
+      },
+      "directa_con_origen/S": {
+        "MAE": 485.26205032383996,
+        "R2": 0.777492855825797,
+        "n": 2617
+      },
+      "directa_sin_origen/M": {
+        "MAE": 514.3000579814737,
+        "R2": 0.7659636266935475,
+        "n": 2617
+      },
+      "directa_sin_origen/S": {
+        "MAE": 517.8025102044535,
+        "R2": 0.7598237868595822,
+        "n": 2617
+      },
+      "persistencia/P": {
+        "MAE": 487.8573786778755,
+        "R2": 0.7186409042195177,
+        "n": 2617
+      }
+    },
+    "contrastes": {
+      "directa_sin_origen: M frente a S": {
+        "ganancia_mae": 3.5024522229796857,
+        "ic": [
+          -6.310672997877371,
+          14.293472910633021
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "directa_sin_origen: M frente a persistencia": {
+        "ganancia_mae": -26.44267930359824,
+        "ic": [
+          -92.7124545288856,
+          35.98689935428248
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "directa_sin_origen: S frente a persistencia": {
+        "ganancia_mae": -29.945131526577917,
+        "ic": [
+          -99.67043305335308,
+          37.39934391788658
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "directa_con_origen: M frente a S": {
+        "ganancia_mae": 4.859564871872027,
+        "ic": [
+          -3.857954917309361,
+          14.441068786098938
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "directa_con_origen: M frente a persistencia": {
+        "ganancia_mae": 7.454893225907518,
+        "ic": [
+          -40.612372752161214,
+          53.77998246601503
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "directa_con_origen: S frente a persistencia": {
+        "ganancia_mae": 2.5953283540354932,
+        "ic": [
+          -49.54076341194598,
+          51.780077023759254
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "directa_con_origen: M frente a control M": {
+        "ganancia_mae": 33.89757252950575,
+        "ic": [
+          8.378412868361732,
+          62.97804824450566
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "directa_con_origen: S frente a control S": {
+        "ganancia_mae": 32.54045988061341,
+        "ic": [
+          5.101006960396104,
+          61.111511599763716
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      }
+    },
+    "reglas": {
+      "directa_con_origen/M": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 20,
+          "tasa": 0.001530221882172915,
+          "media_cambio_absoluto": 16.102356913588757,
+          "fraccion_respuesta_no_nula": 0.5336648814078041,
+          "descensos": 586,
+          "aumentos": 6389
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 64,
+          "tasa": 0.004896710022953328,
+          "media_cambio_absoluto": 23.028851917265087,
+          "fraccion_respuesta_no_nula": 0.5338944146901301,
+          "descensos": 583,
+          "aumentos": 6395
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 807,
+          "tasa": 0.061673672143675966,
+          "media_cambio_absoluto": 30.069340601021906,
+          "fraccion_respuesta_no_nula": 0.5351929690485289,
+          "descensos": 5972,
+          "aumentos": 1031
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 861,
+          "tasa": 0.06580053496369889,
+          "media_cambio_absoluto": 44.10739057978879,
+          "fraccion_respuesta_no_nula": 0.5365685899885365,
+          "descensos": 5972,
+          "aumentos": 1049
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 5121,
+          "tasa": 0.43306553911205076,
+          "media_cambio_absoluto": 67.96718869633028,
+          "fraccion_respuesta_no_nula": 0.6366173361522198,
+          "descensos": 0,
+          "aumentos": 7528
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 5991,
+          "tasa": 0.5066384778012685,
+          "media_cambio_absoluto": 40.59567959075611,
+          "fraccion_respuesta_no_nula": 0.5762367864693446,
+          "descensos": 0,
+          "aumentos": 6814
+        }
+      },
+      "directa_con_origen/S": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 1378,
+          "tasa": 0.10543228768171385,
+          "media_cambio_absoluto": 19.74582880578321,
+          "fraccion_respuesta_no_nula": 0.5363427697016068,
+          "descensos": 2245,
+          "aumentos": 4765
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 1507,
+          "tasa": 0.11530221882172915,
+          "media_cambio_absoluto": 28.229599957581538,
+          "fraccion_respuesta_no_nula": 0.5362662586074981,
+          "descensos": 2263,
+          "aumentos": 4746
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 4605,
+          "tasa": 0.3519296904852885,
+          "media_cambio_absoluto": 27.843529684699053,
+          "fraccion_respuesta_no_nula": 0.5554451662208636,
+          "descensos": 657,
+          "aumentos": 6611
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 5346,
+          "tasa": 0.4085594191822698,
+          "media_cambio_absoluto": 41.12244286230927,
+          "fraccion_respuesta_no_nula": 0.5664501337409247,
+          "descensos": 671,
+          "aumentos": 6741
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 5315,
+          "tasa": 0.44947145877378436,
+          "media_cambio_absoluto": 61.07271398104405,
+          "fraccion_respuesta_no_nula": 0.6181818181818182,
+          "descensos": 0,
+          "aumentos": 7310
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 6099,
+          "tasa": 0.5157716701902748,
+          "media_cambio_absoluto": 36.78727134174722,
+          "fraccion_respuesta_no_nula": 0.5609302325581396,
+          "descensos": 0,
+          "aumentos": 6633
+        }
+      },
+      "directa_sin_origen/M": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 2,
+          "tasa": 0.0001530221882172915,
+          "media_cambio_absoluto": 37.080502173437395,
+          "fraccion_respuesta_no_nula": 0.5899770466717674,
+          "descensos": 182,
+          "aumentos": 7529
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 5,
+          "tasa": 0.00038255547054322876,
+          "media_cambio_absoluto": 52.743269331559866,
+          "fraccion_respuesta_no_nula": 0.5903596021423106,
+          "descensos": 184,
+          "aumentos": 7532
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 1816,
+          "tasa": 0.1387848681696599,
+          "media_cambio_absoluto": 34.66394004548518,
+          "fraccion_respuesta_no_nula": 0.5932747420710738,
+          "descensos": 5571,
+          "aumentos": 2192
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 1946,
+          "tasa": 0.14871990829193732,
+          "media_cambio_absoluto": 50.875512734228195,
+          "fraccion_respuesta_no_nula": 0.5974780282766526,
+          "descensos": 5545,
+          "aumentos": 2273
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 3334,
+          "tasa": 0.2819450317124736,
+          "media_cambio_absoluto": 109.75475176284752,
+          "fraccion_respuesta_no_nula": 0.773107822410148,
+          "descensos": 0,
+          "aumentos": 9142
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 4563,
+          "tasa": 0.38587737843551795,
+          "media_cambio_absoluto": 64.14414290351753,
+          "fraccion_respuesta_no_nula": 0.6866807610993657,
+          "descensos": 0,
+          "aumentos": 8120
+        }
+      },
+      "directa_sin_origen/S": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 506,
+          "tasa": 0.03871461361897475,
+          "media_cambio_absoluto": 27.888200861283423,
+          "fraccion_respuesta_no_nula": 0.5603672532517215,
+          "descensos": 889,
+          "aumentos": 6435
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 590,
+          "tasa": 0.045141545524101,
+          "media_cambio_absoluto": 39.703085211559234,
+          "fraccion_respuesta_no_nula": 0.5606732976281561,
+          "descensos": 915,
+          "aumentos": 6413
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 6339,
+          "tasa": 0.48444784103935806,
+          "media_cambio_absoluto": 47.0207919999822,
+          "fraccion_respuesta_no_nula": 0.5942682460833015,
+          "descensos": 401,
+          "aumentos": 7375
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 6849,
+          "tasa": 0.5234237676729079,
+          "media_cambio_absoluto": 69.74178665836148,
+          "fraccion_respuesta_no_nula": 0.6147497134123041,
+          "descensos": 402,
+          "aumentos": 7642
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 3993,
+          "tasa": 0.33767441860465114,
+          "media_cambio_absoluto": 93.60596498368864,
+          "fraccion_respuesta_no_nula": 0.7315010570824524,
+          "descensos": 0,
+          "aumentos": 8650
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 5044,
+          "tasa": 0.426553911205074,
+          "media_cambio_absoluto": 55.23928631642872,
+          "fraccion_respuesta_no_nula": 0.6438054968287527,
+          "descensos": 0,
+          "aumentos": 7613
+        }
+      }
+    },
+    "diurno": {
+      "directa_con_origen/M": {
+        "MAE": 1036.4789525902765,
+        "R2": 0.5695765702524289,
+        "n": 1167
+      },
+      "directa_con_origen/S": {
+        "MAE": 1046.4895503241241,
+        "R2": 0.5664231018760515,
+        "n": 1167
+      },
+      "directa_sin_origen/M": {
+        "MAE": 1091.011143981746,
+        "R2": 0.5458137373024192,
+        "n": 1167
+      },
+      "directa_sin_origen/S": {
+        "MAE": 1106.6399875208583,
+        "R2": 0.5331939273249057,
+        "n": 1167
+      },
+      "persistencia/P": {
+        "MAE": 1079.6437789203083,
+        "R2": 0.44977770330519073,
+        "n": 1167
+      }
+    },
+    "contrastes_diurnos": {
+      "directa_sin_origen: M frente a S": {
+        "ganancia_mae": 15.62884353911216,
+        "ic": [
+          -7.48403922416059,
+          42.26033264171304
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "directa_sin_origen: M frente a persistencia": {
+        "ganancia_mae": -11.367365061437768,
+        "ic": [
+          -157.51485445839106,
+          128.9535320198549
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "directa_sin_origen: S frente a persistencia": {
+        "ganancia_mae": -26.996208600549924,
+        "ic": [
+          -182.2011460704987,
+          121.21773902595415
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "directa_con_origen: M frente a S": {
+        "ganancia_mae": 10.010597733847753,
+        "ic": [
+          -10.395692371980807,
+          30.92992284978843
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "directa_con_origen: M frente a persistencia": {
+        "ganancia_mae": 43.164826330031985,
+        "ic": [
+          -65.04330769450807,
+          147.3784915316328
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "directa_con_origen: S frente a persistencia": {
+        "ganancia_mae": 33.15422859618425,
+        "ic": [
+          -83.46989801685477,
+          145.55040186353543
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "directa_con_origen: M frente a control M": {
+        "ganancia_mae": 54.532191391469745,
+        "ic": [
+          -4.366833962536975,
+          127.08676367408685
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "directa_con_origen: S frente a control S": {
+        "ganancia_mae": 60.15043719673416,
+        "ic": [
+          -1.6460163892502198,
+          125.73066375476753
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      }
+    }
+  }
+}

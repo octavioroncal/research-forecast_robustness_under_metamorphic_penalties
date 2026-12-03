@@ -1,0 +1,12 @@
+\subsection{Infecar generation 24 hours ahead}
+\label{sec:energy}
+
+We increase the station radiation forecast for the target hour by 20\% and 30\%. All 1,167 daylight hours meet the eligibility threshold. Counting every decrease at zero tolerance, the pooled daylight failure rate fell from 92.7\% for S to 2.2\% for M in KAN, a reduction of 90.50 percentage points (pointwise 95\% interval 88.42 to 92.37). In TabNet it fell from 75.6\% to 53.8\%, a reduction of 21.82 points (16.55 to 29.06).
+
+KAN M increased its forecast in about 89\% of daylight checks at both magnitudes (Table~\ref{tab:daylight-response}). Its median changes were $+5.5$ and $+8.2$~Wh, and the mean absolute changes fell from 46.9 to 8.6~Wh and from 69.3 to 12.5~Wh. TabNet M also increased its forecast more frequently, and its median response remained negative at both magnitudes. The flat control tied in every check. It passed even at zero tolerance and preserved S's MAE.
+
+\input{sections/experiment-response}
+
+On observed daylight generation, the paired MAE gain (S minus M) was $-1.2$~Wh ($-18.5$ to $12.9$) for KAN and $5.6$~Wh ($-13.4$ to $29.8$) for TabNet. The all-hour intervals for the S--M gains also included zero (Table~\ref{tab:experiment-accuracy}). Over all hours, KAN S and M recorded 442.4 and 442.6~Wh, and TabNet S and M recorded 484.4 and 478.7~Wh. Persistence recorded 487.9~Wh.
+
+At the tolerance derived from validation targets, KAN M had zero daylight failures out of 11,670 checks, compared with 7,491 for S (Table~\ref{tab:experiment-failures}). The test set contains another 498 eligible hours outside daylight. Across all 16,650 checks KAN M had no decreases beyond that tolerance and 803 decreases within it. S had 7,495 failures at that tolerance, and the KAN M control trained with the original rules had 8,495 when evaluated on the same target-hour radiation perturbations.

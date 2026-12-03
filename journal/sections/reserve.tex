@@ -1,0 +1,7 @@
+\subsubsection{Temporal reserve}
+\label{sec:reserve}
+
+The selected TabNet pair was evaluated on 2,012 profile-day pairs across 38 later target dates. With area only, S had 20,298 failures and M had 18,103 out of 45,745 checks (Table~\ref{tab:reserve-conformity}). Of the 2,195 fewer failures, 2,044 came from the area rule and 151 from rainfall. There were no humidity failures. Linked area yielded 15,950 failures for S and 14,927 for M out of the same number of checks. The reductions were 4.80 and 2.24 percentage points, respectively, and their pointwise intervals excluded zero under both block lengths.
+
+TabNet S obtained a reserve MAE of 478.1~kg and M obtained 483.3~kg (Table~\ref{tab:experiment-reserve}). The paired gain for M was $-5.2$~kg, with intervals from $-19.0$ to $3.9$~kg for seven-day blocks and from $-20.2$ to $4.6$~kg for 14-day blocks. Persistence recorded 533.6~kg and the ridge correction recorded 483.4~kg.
+\input{sections/experiment-reserve}

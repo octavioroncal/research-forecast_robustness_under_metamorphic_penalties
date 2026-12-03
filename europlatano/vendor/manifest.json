@@ -1,0 +1,105 @@
+{
+  "files": [
+    {
+      "kind": "verbatim",
+      "path": "picota/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "kind": "minimal package initializer",
+      "path": "picota/framework/__init__.py",
+      "sha256": "59a6337b44384f700b714363f9c59889944f24bacc738e7be1d47be4c95bbbaa",
+      "upstream_sha256": "c1d82f558d5b346b48bab705ee9b420565bc483200b600cf67d9b794ac2089f2"
+    },
+    {
+      "kind": "verbatim",
+      "path": "picota/framework/control/Device.py",
+      "sha256": "d0147f067c9d49aecdce3a149e0ca380f163d4239bdb55ad5542c3e9b81ae544",
+      "upstream_sha256": "d0147f067c9d49aecdce3a149e0ca380f163d4239bdb55ad5542c3e9b81ae544"
+    },
+    {
+      "kind": "minimal package initializer",
+      "path": "picota/framework/control/__init__.py",
+      "sha256": "59a6337b44384f700b714363f9c59889944f24bacc738e7be1d47be4c95bbbaa",
+      "upstream_sha256": "5daf6d72ec3259963d5eed508b35bf4fd44243f8e9a72801c285366fbd04b49b"
+    },
+    {
+      "kind": "verbatim",
+      "path": "picota/framework/control/kan/KAL.py",
+      "sha256": "a81dff0a1951997906a595f3ceef12aaaf3e40aeb4dfa090540d099f6932cf64",
+      "upstream_sha256": "a81dff0a1951997906a595f3ceef12aaaf3e40aeb4dfa090540d099f6932cf64"
+    },
+    {
+      "kind": "verbatim",
+      "path": "picota/framework/control/kan/KAN.py",
+      "sha256": "c34aa28ed2bd9530241550a0cad7978c253c60d6839f5fb637d4dacecc0ce610",
+      "upstream_sha256": "c34aa28ed2bd9530241550a0cad7978c253c60d6839f5fb637d4dacecc0ce610"
+    },
+    {
+      "kind": "verbatim",
+      "path": "picota/framework/control/kan/NormalizationLayer.py",
+      "sha256": "8c0b091a890868d3bff23f895cb1bafe7f61c278bc6add092f519e06d4a2081c",
+      "upstream_sha256": "8c0b091a890868d3bff23f895cb1bafe7f61c278bc6add092f519e06d4a2081c"
+    },
+    {
+      "kind": "verbatim",
+      "path": "picota/framework/control/kan/ParametricSigmoid.py",
+      "sha256": "b63c803a0bf7d7c2c35b21d6fdd86fd1f7536592b75d5eb9118efdce4c93771b",
+      "upstream_sha256": "b63c803a0bf7d7c2c35b21d6fdd86fd1f7536592b75d5eb9118efdce4c93771b"
+    },
+    {
+      "kind": "verbatim",
+      "path": "picota/framework/control/kan/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "kind": "verbatim",
+      "path": "picota/framework/control/kan/normalization/NormalizationLayer.py",
+      "sha256": "e2a0ed394e72f02ecd194fe02b3bcb4723430ff1ca1aead640fb2c65e15f97ae",
+      "upstream_sha256": "e2a0ed394e72f02ecd194fe02b3bcb4723430ff1ca1aead640fb2c65e15f97ae"
+    },
+    {
+      "kind": "verbatim",
+      "path": "picota/framework/control/kan/normalization/NormalizationParametricSigmoid.py",
+      "sha256": "98d757fb2dfae437db03334dd8d5a0a663ecd3e15823229cd2f65dd6ef88375b",
+      "upstream_sha256": "98d757fb2dfae437db03334dd8d5a0a663ecd3e15823229cd2f65dd6ef88375b"
+    },
+    {
+      "kind": "verbatim",
+      "path": "picota/framework/control/kan/normalization/__init__.py",
+      "sha256": "6d6ca6923b40581eca3860d04d2bea0879eb701ad3bb4e39ef5399a08a301e59",
+      "upstream_sha256": "6d6ca6923b40581eca3860d04d2bea0879eb701ad3bb4e39ef5399a08a301e59"
+    },
+    {
+      "kind": "verbatim",
+      "path": "picota/framework/control/training/AttentiveTransformer.py",
+      "sha256": "ffd77e0e075503287e56d1f48cfb775e28cea8726c2892cfa9da466f3890b491",
+      "upstream_sha256": "ffd77e0e075503287e56d1f48cfb775e28cea8726c2892cfa9da466f3890b491"
+    },
+    {
+      "kind": "verbatim",
+      "path": "picota/framework/control/training/FeatureTransformer.py",
+      "sha256": "3eab4c505ba3f61bf162bafe05df0d5a73982b1c54d801253d9d107af06fcab0",
+      "upstream_sha256": "3eab4c505ba3f61bf162bafe05df0d5a73982b1c54d801253d9d107af06fcab0"
+    },
+    {
+      "kind": "verbatim",
+      "path": "picota/framework/control/training/TabNetRegressor.py",
+      "sha256": "bf15f7af862dee5d1fb6146971e45b8f25e74081a38601b1197569e2a742ddbc",
+      "upstream_sha256": "bf15f7af862dee5d1fb6146971e45b8f25e74081a38601b1197569e2a742ddbc"
+    },
+    {
+      "kind": "minimal package initializer",
+      "path": "picota/framework/control/training/__init__.py",
+      "sha256": "59a6337b44384f700b714363f9c59889944f24bacc738e7be1d47be4c95bbbaa",
+      "upstream_sha256": "52a0a9135695ed38315283e7c44d0d2e89e31546ff5160cb408733f154e6a0b0"
+    }
+  ],
+  "license": "Not declared in the source distribution",
+  "package": "picota-runtime-trainer",
+  "project": "https://github.com/picota-dt/picota",
+  "source_snapshot": "experiment-runtime-real-mr/picota-ml, local source distribution",
+  "version": "0.1.0"
+}

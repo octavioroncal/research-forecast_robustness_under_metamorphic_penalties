@@ -1,0 +1,726 @@
+{
+  "energigran": {
+    "mae_r2": {
+      "historia/M": {
+        "MAE": 445.67815478275446,
+        "R2": 0.7942204197601958,
+        "n": 2617
+      },
+      "historia/S": {
+        "MAE": 443.5594182494151,
+        "R2": 0.7971657493829725,
+        "n": 2617
+      },
+      "historia/lineal": {
+        "MAE": 492.65829978397704,
+        "R2": 0.7925407591092096,
+        "n": 2617
+      },
+      "historia_meteo/M": {
+        "MAE": 446.94296425731994,
+        "R2": 0.7951972249287883,
+        "n": 2617
+      },
+      "historia_meteo/S": {
+        "MAE": 442.70740945502683,
+        "R2": 0.7964338034420271,
+        "n": 2617
+      },
+      "historia_meteo/lineal": {
+        "MAE": 498.0535592568572,
+        "R2": 0.7901264730744264,
+        "n": 2617
+      },
+      "persistencia/P": {
+        "MAE": 487.8573786778755,
+        "R2": 0.7186409042195177,
+        "n": 2617
+      },
+      "prevision_meteo/M": {
+        "MAE": 445.82384716320354,
+        "R2": 0.7968256987132739,
+        "n": 2617
+      },
+      "prevision_meteo/S": {
+        "MAE": 442.415214802014,
+        "R2": 0.7985604006144376,
+        "n": 2617
+      },
+      "prevision_meteo/lineal": {
+        "MAE": 483.4491323277638,
+        "R2": 0.7909648382572242,
+        "n": 2617
+      }
+    },
+    "contrastes": {
+      "historia_meteo: M frente a S": {
+        "ganancia_mae": -4.235554802293128,
+        "ic": [
+          -15.420678357152287,
+          6.615392468557725
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "historia_meteo: M frente a persistencia": {
+        "ganancia_mae": 40.914414420555445,
+        "ic": [
+          -11.816377122298833,
+          98.52161613987583
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "historia_meteo: S frente a persistencia": {
+        "ganancia_mae": 45.149969222848576,
+        "ic": [
+          -6.534728333969902,
+          99.65911389075072
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "historia_meteo: M frente a control M": {
+        "ganancia_mae": -1.264809474565529,
+        "ic": [
+          -11.082547036858728,
+          9.591129773737144
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "historia_meteo: S frente a control S": {
+        "ganancia_mae": 0.8520087943882982,
+        "ic": [
+          -9.057370296027964,
+          11.943523153483978
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "historia_meteo: M frente a correccion lineal": {
+        "ganancia_mae": 51.11059499953724,
+        "ic": [
+          19.01242500873628,
+          80.37211325325133
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "prevision_meteo: M frente a S": {
+        "ganancia_mae": -3.408632361189537,
+        "ic": [
+          -17.49065701593438,
+          8.93028834964306
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "prevision_meteo: M frente a persistencia": {
+        "ganancia_mae": 42.033531514671886,
+        "ic": [
+          -9.263943826023205,
+          95.89263174887259
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "prevision_meteo: S frente a persistencia": {
+        "ganancia_mae": 45.44216387586142,
+        "ic": [
+          -4.837898493206708,
+          98.27430468638566
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "prevision_meteo: M frente a control M": {
+        "ganancia_mae": 1.119117094116442,
+        "ic": [
+          -13.77487549812709,
+          13.308353129808266
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "prevision_meteo: S frente a control S": {
+        "ganancia_mae": 0.29219465301285,
+        "ic": [
+          -12.74974040343742,
+          12.587106315702085
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "prevision_meteo: M frente a correccion lineal": {
+        "ganancia_mae": 37.62528516456024,
+        "ic": [
+          1.6348584942184934,
+          70.55003015288263
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      }
+    },
+    "reglas": {
+      "historia/M": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 5.399981461450824,
+          "fraccion_respuesta_no_nula": 0.4941086457536343,
+          "descensos": 591,
+          "aumentos": 5867
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 7.888115654041967,
+          "fraccion_respuesta_no_nula": 0.4941086457536343,
+          "descensos": 564,
+          "aumentos": 5894
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 37.40100827810594,
+          "fraccion_respuesta_no_nula": 0.4950706916316393,
+          "descensos": 6472,
+          "aumentos": 6
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 55.989714644788066,
+          "fraccion_respuesta_no_nula": 0.4950706916316393,
+          "descensos": 6472,
+          "aumentos": 6
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 11207,
+          "tasa": 0.947737843551797,
+          "media_cambio_absoluto": 4.8838594339827655,
+          "fraccion_respuesta_no_nula": 0.45133192389006344,
+          "descensos": 1428,
+          "aumentos": 3909
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 11678,
+          "tasa": 0.9875687103594081,
+          "media_cambio_absoluto": 3.11117615475202,
+          "fraccion_respuesta_no_nula": 0.44684989429175476,
+          "descensos": 1377,
+          "aumentos": 3907
+        }
+      },
+      "historia/S": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 3846,
+          "tasa": 0.29426166794185155,
+          "media_cambio_absoluto": 31.387022749574918,
+          "fraccion_respuesta_no_nula": 0.506044376434583,
+          "descensos": 6576,
+          "aumentos": 38
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 4184,
+          "tasa": 0.3201224177505738,
+          "media_cambio_absoluto": 45.88579138799128,
+          "fraccion_respuesta_no_nula": 0.506044376434583,
+          "descensos": 6577,
+          "aumentos": 37
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 182,
+          "tasa": 0.013909056171188384,
+          "media_cambio_absoluto": 20.16045496136148,
+          "fraccion_respuesta_no_nula": 0.5059228123805884,
+          "descensos": 5848,
+          "aumentos": 772
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 251,
+          "tasa": 0.019182269774551012,
+          "media_cambio_absoluto": 30.277416314432283,
+          "fraccion_respuesta_no_nula": 0.5063049293083683,
+          "descensos": 5876,
+          "aumentos": 749
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 11825,
+          "tasa": 1.0,
+          "media_cambio_absoluto": 41.52734917254845,
+          "fraccion_respuesta_no_nula": 0.45276955602537,
+          "descensos": 5354,
+          "aumentos": 0
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 11825,
+          "tasa": 1.0,
+          "media_cambio_absoluto": 27.63855624366434,
+          "fraccion_respuesta_no_nula": 0.45217758985200845,
+          "descensos": 5347,
+          "aumentos": 0
+        }
+      },
+      "historia_meteo/M": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 4.172025410643232,
+          "fraccion_respuesta_no_nula": 0.5071155317521041,
+          "descensos": 642,
+          "aumentos": 5986
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 6.116983771922035,
+          "fraccion_respuesta_no_nula": 0.5071920428462127,
+          "descensos": 615,
+          "aumentos": 6014
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 45.94170698709538,
+          "fraccion_respuesta_no_nula": 0.5069927397783722,
+          "descensos": 6634,
+          "aumentos": 0
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 68.42372868958311,
+          "fraccion_respuesta_no_nula": 0.5069927397783722,
+          "descensos": 6634,
+          "aumentos": 0
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 11490,
+          "tasa": 0.9716701902748415,
+          "media_cambio_absoluto": 4.082505200181181,
+          "fraccion_respuesta_no_nula": 0.46985200845665964,
+          "descensos": 1512,
+          "aumentos": 4044
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 11791,
+          "tasa": 0.9971247357293869,
+          "media_cambio_absoluto": 2.5850201091265603,
+          "fraccion_respuesta_no_nula": 0.4630021141649049,
+          "descensos": 1469,
+          "aumentos": 4006
+        }
+      },
+      "historia_meteo/S": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 4050,
+          "tasa": 0.3098699311400153,
+          "media_cambio_absoluto": 34.11168064822986,
+          "fraccion_respuesta_no_nula": 0.5068094873756694,
+          "descensos": 6624,
+          "aumentos": 0
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 4338,
+          "tasa": 0.33190512624330526,
+          "media_cambio_absoluto": 49.70818287588878,
+          "fraccion_respuesta_no_nula": 0.5068094873756694,
+          "descensos": 6624,
+          "aumentos": 0
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 23.489035864493452,
+          "fraccion_respuesta_no_nula": 0.5063049293083683,
+          "descensos": 6625,
+          "aumentos": 0
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 35.078635582929486,
+          "fraccion_respuesta_no_nula": 0.5063049293083683,
+          "descensos": 6625,
+          "aumentos": 0
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 11825,
+          "tasa": 1.0,
+          "media_cambio_absoluto": 35.47039524045692,
+          "fraccion_respuesta_no_nula": 0.4536997885835095,
+          "descensos": 5365,
+          "aumentos": 0
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 11825,
+          "tasa": 1.0,
+          "media_cambio_absoluto": 23.396778475304195,
+          "fraccion_respuesta_no_nula": 0.45260042283298096,
+          "descensos": 5352,
+          "aumentos": 0
+        }
+      },
+      "prevision_meteo/M": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 4.654256119888901,
+          "fraccion_respuesta_no_nula": 0.5206579954093343,
+          "descensos": 805,
+          "aumentos": 6000
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 6.804413386450799,
+          "fraccion_respuesta_no_nula": 0.5206579954093343,
+          "descensos": 763,
+          "aumentos": 6042
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 32.89830305374825,
+          "fraccion_respuesta_no_nula": 0.5210546427206725,
+          "descensos": 6812,
+          "aumentos": 6
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 48.886086542741616,
+          "fraccion_respuesta_no_nula": 0.5210546427206725,
+          "descensos": 6812,
+          "aumentos": 6
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 11297,
+          "tasa": 0.9553488372093023,
+          "media_cambio_absoluto": 5.294658227788111,
+          "fraccion_respuesta_no_nula": 0.4907399577167019,
+          "descensos": 1448,
+          "aumentos": 4355
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 11767,
+          "tasa": 0.9950951374207189,
+          "media_cambio_absoluto": 3.38127913274848,
+          "fraccion_respuesta_no_nula": 0.4833826638477801,
+          "descensos": 1391,
+          "aumentos": 4325
+        },
+        "revisada/Infecar.radiation_forecast@1.2": {
+          "elegibles": 8325,
+          "fallos": 4067,
+          "tasa": 0.4885285285285285,
+          "media_cambio_absoluto": 43.9974373941589,
+          "fraccion_respuesta_no_nula": 0.7727327327327327,
+          "descensos": 6433,
+          "aumentos": 0
+        },
+        "revisada/Infecar.radiation_forecast@1.3": {
+          "elegibles": 8325,
+          "fallos": 4428,
+          "tasa": 0.5318918918918919,
+          "media_cambio_absoluto": 65.06801422417355,
+          "fraccion_respuesta_no_nula": 0.7727327327327327,
+          "descensos": 6433,
+          "aumentos": 0
+        }
+      },
+      "prevision_meteo/S": {
+        "original/Infecar.radiation@1.2": {
+          "elegibles": 13070,
+          "fallos": 3965,
+          "tasa": 0.30336648814078043,
+          "media_cambio_absoluto": 30.017413522848365,
+          "fraccion_respuesta_no_nula": 0.5310635042081102,
+          "descensos": 6941,
+          "aumentos": 0
+        },
+        "original/Infecar.radiation@1.3": {
+          "elegibles": 13070,
+          "fallos": 4288,
+          "tasa": 0.328079571537873,
+          "media_cambio_absoluto": 43.715428081878365,
+          "fraccion_respuesta_no_nula": 0.5310635042081102,
+          "descensos": 6941,
+          "aumentos": 0
+        },
+        "original/cellTemperature@1.1": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 18.51922821419605,
+          "fraccion_respuesta_no_nula": 0.530913259457394,
+          "descensos": 6633,
+          "aumentos": 314
+        },
+        "original/cellTemperature@1.15": {
+          "elegibles": 13085,
+          "fallos": 0,
+          "tasa": 0.0,
+          "media_cambio_absoluto": 27.61014392803817,
+          "fraccion_respuesta_no_nula": 0.5310661062285059,
+          "descensos": 6638,
+          "aumentos": 311
+        },
+        "original/grid@0.7": {
+          "elegibles": 11825,
+          "fallos": 11825,
+          "tasa": 1.0,
+          "media_cambio_absoluto": 33.738793617035476,
+          "fraccion_respuesta_no_nula": 0.48050739957716704,
+          "descensos": 5682,
+          "aumentos": 0
+        },
+        "original/grid@0.8": {
+          "elegibles": 11825,
+          "fallos": 11825,
+          "tasa": 1.0,
+          "media_cambio_absoluto": 22.341487126543324,
+          "fraccion_respuesta_no_nula": 0.4794080338266385,
+          "descensos": 5669,
+          "aumentos": 0
+        },
+        "revisada/Infecar.radiation_forecast@1.2": {
+          "elegibles": 8325,
+          "fallos": 3489,
+          "tasa": 0.4190990990990991,
+          "media_cambio_absoluto": 33.249675691667036,
+          "fraccion_respuesta_no_nula": 0.7705705705705705,
+          "descensos": 6400,
+          "aumentos": 15
+        },
+        "revisada/Infecar.radiation_forecast@1.3": {
+          "elegibles": 8325,
+          "fallos": 4006,
+          "tasa": 0.4812012012012012,
+          "media_cambio_absoluto": 49.14972560914113,
+          "fraccion_respuesta_no_nula": 0.7705705705705705,
+          "descensos": 6400,
+          "aumentos": 15
+        }
+      }
+    },
+    "diurno": {
+      "historia/M": {
+        "MAE": 967.4242278703103,
+        "R2": 0.5986048205783521,
+        "n": 1167
+      },
+      "historia/S": {
+        "MAE": 958.6164492184416,
+        "R2": 0.6047224105751309,
+        "n": 1167
+      },
+      "historia/lineal": {
+        "MAE": 1013.0043114544003,
+        "R2": 0.5997861422033615,
+        "n": 1167
+      },
+      "historia_meteo/M": {
+        "MAE": 967.6356834804,
+        "R2": 0.6006458692926224,
+        "n": 1167
+      },
+      "historia_meteo/S": {
+        "MAE": 959.5952743255322,
+        "R2": 0.6029988020844315,
+        "n": 1167
+      },
+      "historia_meteo/lineal": {
+        "MAE": 1016.6347163470872,
+        "R2": 0.5965754124012951,
+        "n": 1167
+      },
+      "persistencia/P": {
+        "MAE": 1079.6437789203083,
+        "R2": 0.44977770330519073,
+        "n": 1167
+      },
+      "prevision_meteo/M": {
+        "MAE": 964.6582860649686,
+        "R2": 0.6039257985516289,
+        "n": 1167
+      },
+      "prevision_meteo/S": {
+        "MAE": 957.3569493281603,
+        "R2": 0.6071697570850453,
+        "n": 1167
+      },
+      "prevision_meteo/lineal": {
+        "MAE": 1018.0308890003247,
+        "R2": 0.5952294343670737,
+        "n": 1167
+      }
+    },
+    "contrastes_diurnos": {
+      "historia_meteo: M frente a S": {
+        "ganancia_mae": -8.040409154867737,
+        "ic": [
+          -32.155899596564446,
+          12.465908912154704
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "historia_meteo: M frente a persistencia": {
+        "ganancia_mae": 112.00809543990849,
+        "ic": [
+          -4.689153655538828,
+          239.0446838609679
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "historia_meteo: S frente a persistencia": {
+        "ganancia_mae": 120.04850459477622,
+        "ic": [
+          5.510028510170081,
+          242.60107060796835
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "historia_meteo: M frente a control M": {
+        "ganancia_mae": -0.211455610089752,
+        "ic": [
+          -20.506705429360206,
+          21.64378447084231
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "historia_meteo: S frente a control S": {
+        "ganancia_mae": -0.9788251070905938,
+        "ic": [
+          -22.859819329026564,
+          20.014717382052147
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "historia_meteo: M frente a correccion lineal": {
+        "ganancia_mae": 48.99903286668724,
+        "ic": [
+          -24.609874626494324,
+          112.31212088093979
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "prevision_meteo: M frente a S": {
+        "ganancia_mae": -7.3013367368081905,
+        "ic": [
+          -33.64165974456737,
+          18.827565279147947
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "prevision_meteo: M frente a persistencia": {
+        "ganancia_mae": 114.98549285533994,
+        "ic": [
+          3.711978170471095,
+          233.04381597120135
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "prevision_meteo: S frente a persistencia": {
+        "ganancia_mae": 122.28682959214812,
+        "ic": [
+          10.084516290093646,
+          239.67008847191613
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "prevision_meteo: M frente a control M": {
+        "ganancia_mae": 2.9773974154314353,
+        "ic": [
+          -26.81643184253425,
+          28.054828378283208
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "prevision_meteo: S frente a control S": {
+        "ganancia_mae": 2.238324997371891,
+        "ic": [
+          -22.03509564041218,
+          28.491892219696084
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      },
+      "prevision_meteo: M frente a correccion lineal": {
+        "ganancia_mae": 53.37260293535613,
+        "ic": [
+          -30.763372681018357,
+          127.1307714639255
+        ],
+        "replicas_validas": 20000,
+        "familia": 48,
+        "bloque_dias": 7
+      }
+    }
+  }
+}
